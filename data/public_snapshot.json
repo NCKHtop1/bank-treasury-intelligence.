@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-11-27T17:13:23.013Z",
+    "checkedAt": "2026-11-30T06:06:52.387Z",
     "tenors": [
       "ON",
       "1W",
@@ -2247,8 +2247,8 @@
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-11-24",
-      "value": 4.91,
+      "date": "2026-11-25",
+      "value": 4.85,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -2303,6 +2303,72 @@
   ],
   "news": [
     {
+      "title": "Tỷ giá và lãi suất liên ngân hàng nhích tăng - thitruongtaichinhtiente.vn",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVgxWWdtLUJoQ0hJcjgyalFmX3ZQV3M2WUdjMWNOTjVVQUNWZTEzR1RVNWdhVnY2a29jb0Z5cW5vSVpxVUt2SXZsSzQwRXpRUmZLMXRybmNoS09FcGV5MTlkdWMtSFJQaEZXVmxJVnl3V3VEeGF5STM2Y2w0dk4zTTVTRFBHX1BQZno4S05TS0F6MDVp?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News"
+    },
+    {
+      "title": "Ngân hàng Nhà nước bơm ròng hơn 120.000 tỷ đồng trong tuần 23/11 - 27/11 - Nhịp sống kinh doanh",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanI1S3NuWTVaSHByTmtfREJlMGozNE5oZXZnMkJaY2lrN3BySVVJeGdZbkhhTVhEWTlONUM0aDhPcENwcG1MYzBMb21taGR1Q0M5QnJtSXk2TzlxRjFzYXlNdmJockNUUmsxVVVaZGlqMmhURVQ4eWE5TjFmRnY2aVFTSFk4MkN5RHlTRHJjcVZscmU5MWkxcHRHRzFydV84QVZ4c2pXc3ZKUFZiSGc?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News"
+    },
+    {
+      "title": "Cú hích thanh khoản từ Ngân hàng Nhà nước trước cao điểm cuối năm - Tạp chí Doanh nhân trẻ",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3cxMkZuZHlkcWZERDZ3VGFJSnF6dFRiRk11MjdzV1BlalJZQTNENVJaZF9VQmtnaE1EaGhTT1NUTWJlbDVvQTJ5Rzg3R2ZBWVk3QV9vSXFvVlBGRGpLUUR4Y0dEcFJkNEhJdlBULUlZejFUSDh3TXFqalloQWhLR1g5anB4RmhZU2doTFFQY3RncDFydGpaTUxZUFR5RG5UTUJhZEkwMDZFa3BN?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News"
+    },
+    {
+      "title": "NHNN bơm ròng kỷ lục khi lãi suất qua đêm tăng lên trên 6,1% tuần qua - VietnamBiz",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVk5dVhZdjZrd3JlUEp4YmZGNFg3dTBjdS1za2tLeUdaOXp5MTI0eDNpb0VGdGdLZ0lFQzlQNHV5RmhPQW5icXdDQ1A4NWVPMHZubzdWMmxWazh6WHJtNFZ6ejJ6NlctUnE4TWFlV3dyMVVNRlFWTDl2cFJkc2hIX19fZ0hWNk5jbWEteFJaT29rNThXSXU1dGh1LWYzNjVmVy16Yk5VN3VwM3dEZWR3?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News"
+    },
+    {
+      "title": "Tỷ giá trung tâm lập đỉnh mới; lãi suất liên ngân hàng vượt 9%/năm - Tin tức 24h",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR2NEQ19vSl9FXzg5UGNKZTdxTnRBUnJBUUV4WlBWWWc2VEdEdG9EaDRzWFktTUNkVDB4bVBkM3hjQV9fZDJlMEV4UDhHM0xKMXdZSGpBc0RGdEtzRUVHMmJya1N4WHlYN1FSWTd0eUttYWIyOGhBYVJXUDAxVk5XUkR6OGh3YzJPN1ZTNm41dUw3QWpNTmxmRmpMTFVkek0xM0ljenlRRTZFYXFMc3RaWEdncEQySk0?oc=5",
+      "date": "2026-11-29",
+      "source": "Google News"
+    },
+    {
+      "title": "NHNN bơm ròng gần 100 nghìn tỷ, lãi suất bắt đầu giảm rõ - Tạp chí Diễn đàn Doanh nghiệp",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnF5SkxHZkczUWNMaTk0U0t0cS1hOFU1U3Bra19tejlCdUdod1B5TUdxTzZncG53YXRoNGJEWko3QUdIekMycHNBS1pYakJ5Rk9IT3BTLW5mYXlYTEh0SDZtemd4VncwVVpzWmFHVG1HSWRpdE9xN3BEVzMwZTIwUU1HaHFRQjhpdThKYll3UUl4Z1NKY3hTbEZnM0hQckdW?oc=5",
+      "date": "2026-11-29",
+      "source": "Google News"
+    },
+    {
+      "title": "Ngân hàng Nhà nước Việt Nam bơm tiền lớn nhất gần 10 năm, hơn 76.000 tỷ đồng - Sputnik Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZHQ4VG5RVTByLVhIalJGakZrS1JvUFRacVpIX243UHJYbEVrUE1icGh3blpJbjl1MXlXZTMzRkFfY3hmbzl5TlJaaE50Qkg3RGUtbndlbl84WXZ4bzVJVTBhTV9oVlBjYklxSmsxamotUkp0RnlaeGxoMjlNU0NPZDBDcmZKRkxhZG1WRFFCLVNybkJLR0NJQ0xBSEUxcDVtb0JabTFzTk1ob1ZzZjEtdlhYcFN3Nms?oc=5",
+      "date": "2026-11-29",
+      "source": "Google News"
+    },
+    {
+      "title": "Phiên 27/11: Ngân hàng Nhà nước bơm ròng 76.000 tỷ đồng, lãi suất qua đêm neo 3,83% - nguoiquansat.vn",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcXZZN2NXQzV2aWNXY3hwWnlUekx2clB6UlIzSldFYTFsWUEzM2FOdUR2clJvOU0zN1BwY3NTWlRFQWMzN0xUMlRqX01UTndoaEtVLU9wcU9CX3QtajBGdXRyR3FsR2MzVnZTa0IwVHllQUhKcEtiRzc0aGZTQjIxMThKLUUtQWhWSDgtZ3NMTU80MTNwRjZVamtjVFRObjcyMVVYYnhYczNid2ZVUThEYlZvQmJ3ZWM?oc=5",
+      "date": "2026-11-28",
+      "source": "Google News"
+    },
+    {
+      "title": "Hơn 80.000 tỷ đồng được bơm qua OMO trong một phiên, lãi suất liên ngân hàng vẫn tăng - MoneyF",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2ozcmtIMVYwVWE5aHJtWDh1YjZLaXdVTkpmYzlEV0xnMlVWT29MbExYVWhISGVQQTdKVnA1M3Q4dDFDa0c2ek1hRFp6Mm5FZ0hscUh3S2h2VkdUc3EzbEpsLTBIazBtTjlFdTc3NTNkbDdpUXFZeXhZOTc0bmdBN0ZrYw?oc=5",
+      "date": "2026-11-28",
+      "source": "Google News"
+    },
+    {
+      "title": "NHNN bơm ròng lượng tiền lớn chưa từng thấy trong phiên 27/11 - 24HMoney",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXpkMjNTQWk2ck9LUUpRY2hMZXotUUxnNW5HczdnS1k1VEFPeXFsbHBaYWpZT3NvX2VnbkNpOFJzdjlVN1dhLTQ1VXltRmhYeUIwUFVkUFBacHU5NW0zdTBDS3htcjBLZ3NnMWZuUGk3RWxJQWFPeGpSN0Z6ZWVucWlkaDdHeklmTzg0aHhqcUxBakJyU0lhMkFKU3RONUJwQkxSSQ?oc=5",
+      "date": "2026-11-28",
+      "source": "Google News"
+    },
+    {
+      "title": "Ngân hàng Nhà nước bơm ròng thanh khoản kỷ lục gần một thập kỷ - VietnamBiz",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX2F5LWNQZUVYekFnTXRPQkxaWUZBYk03SlFKTm54ZExYZEJiaDRtNGFFY1NRdzdzVHk5bTlXb3lQVXBtdkJKMDRWVnBkWmtmMFJKdU84a1FTMVZqaWJrdHY4V2g0cDRjNm5QQXRtRktDS3hnMmZCal9yd1IwUFRCdEplRGpkNi1JLWxYLU5VT2ZtX1NPNGw0T2p2XzlGYkhsNS1NSWctS2E?oc=5",
+      "date": "2026-11-28",
+      "source": "Google News"
+    },
+    {
       "title": "Tín dụng cuối năm tăng tốc, lãi suất liên ngân hàng tiếp đà đi lên - VietnamFinance",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQmgzN2tzS25Sb2JhanpQS3loM014R0dQa21rTG1UX2I3b1dGa1Z6c2xCT0Y2TTFuY3VwNjBLUG5jOEh6MzdMdXlJLUR3clZ0X0Z5VTJsLWRBSVBMSXNMN2JQWnB1bjh2Nk9xQldNeE9HV2MzbG5hc2JocVJTdFVlV3Nfbm1aUWgteDZGbEU2RnZZTzdheXNfREIzSXVfSnBEVzE2WHFLNA?oc=5",
       "date": "2026-11-27",
@@ -2355,72 +2421,6 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbldXeElJZXFsTno2WlZKUV9Jd3pJYUx2RTdWZW12TllfMHV4LThTSzByem53bjlyNEJrcXJnXzlKMXgwYjIzT1loLW9mUEtOUXdONUhDaHQtSEthM1ZhNWRDWHh5c3BPMGs5LW5seGZQS0pzaTJ2TkdwY2o2ZHZNc0s2T0NfTnFqcDV0S2JETGg1VDhNMkwtNnVQVGcyTGV4bVlESm9xUFdXbnVIUFB5ODVoMnpZaVdILXc?oc=5",
       "date": "2026-11-23",
       "source": "Google News"
-    },
-    {
-      "title": "NHNN tiếp tục hút ròng hơn 10.800 tỷ trong tuần qua, lãi suất liên ngân hàng dao động trong biên độ hẹp - VietnamBiz",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTHM1aWFadHVyTmVhVU12ODdURkM5NVFCSjVHaUJuOEZYTjVoalQ5N0NiZzQxOHQtbVB0NGw2eEhJbGZZMHJNcktvbmpETDJJWmRQVktuQXVWcVJKUUQ1Um1GZFExUEJHRVA5WkNJa3J0a2JxSklpS190REJ2bHN1M0Zmc09MYS0yaDVXaV9zTTllWFRRdE1XQ1Rod0s0WTNkQWFpM3g4V0lNODQ2aWg1Q2ZWVUNqblJWZno1YmQ4T2g4aEtBODR4OHU1UkphNHV6dkxHSmlqSFNaMGs?oc=5",
-      "date": "2026-11-23",
-      "source": "Google News"
-    },
-    {
-      "title": "Tuần (16-20/11): Ngân hàng Nhà nước hút ròng 10.825 tỷ đồng, lãi suất qua đêm neo mức 4,5% - nguoiquansat.vn",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbk1SX1VWcHpmaXBiNmpZQk5sZlhmTUJHX0kyTU9tS29kZlY0MFlqejl1ai0tandKTFhGUDk1LWI0RUx5cGtyd3dUWHUwSUVOZS1KZDNaZGJ1Z0Fva1Btcl9qR3J5T3lMN2lzR0xVNW9uY05QNWpMeV80eHFFZ1c0Q3c0X1RtcjR5ek1Eck5nblVyQlY1SzNIc0xSLVBMSjFBZnliTXhnbV95dlp4d0FYYnVGa2gtOXFTR0Nid0tB?oc=5",
-      "date": "2026-11-23",
-      "source": "Google News"
-    },
-    {
-      "title": "Tuần 16-20/11: Lãi suất liên ngân hàng biến động trái chiều, NHNN hút ròng hơn 10.800 tỷ đồng - Tạp chí Nhịp sống thị trường",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUFVQelBCNllwVVV6Uk43c1BzeTJCZHdtOFI4Q3hiMV9taVVBWlBzYmpQT1ZJRWdxaU9BWWo1Q2pYaUQ5dFFvQkYwY2VQVXhqVjgyOTNfLWw5Ymw2VkQ1dUg0dUloQWM1NnExWVdRdllvUndVYmFhQTV2SUgyVWN4bGl5eUM3Qjg3b0o3MHViVTB3c0g1YzR0ekt6MmRWTndFakxhZGltdjlHMjBKUXQ5MGxoLUhtYXNoVFJjZUZxb0h6OXZP?oc=5",
-      "date": "2026-11-23",
-      "source": "Google News"
-    },
-    {
-      "title": "Phiên 23/11: Ngân hàng Nhà nước bơm ròng 7.260 tỷ đồng, lãi suất qua đêm neo mức 4,5% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MaS13UDIxNWJXU1FId3QybkxnM3dKRnBXNnEwdzhLcy1nSjUwTGxBREVXeGN6cXhuOHRiODZ5MEdEREItLVRHQUVMQnVidksyWEFlMWswa3NGMW9TakxvQThlVEdlMEZLN3RlcGZR?oc=5",
-      "date": "2026-11-23",
-      "source": "Google News"
-    },
-    {
-      "title": "Phiên 23/11: Ngân hàng Nhà nước bơm ròng 7.260 tỷ đồng, lãi suất qua đêm neo mức 4,5% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80UjU4NWk0ZnIzY1JxcTRMNDE4U1BRVlhjRkVUXzJhbnNuUGRWZU5PVm11N3dkMmZJeW54Mm1mMmpGZXVsNFZxUlBSa0JPZXpjZllqX3pqQ2tTbnE0T1hhWHFEd2FXWkdYX0dMUEdB?oc=5",
-      "date": "2026-11-23",
-      "source": "Google News"
-    },
-    {
-      "title": "Thanh khoản ngân hàng cải thiện, lãi suất qua đêm giảm: Dư địa hạ nhiệt lãi suất đang rộng mở? - thitruongtaichinhtiente.vn",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeFBpNlpuZzJnRVROWE9iVENpWC1tS0ZQSzhucXplMFVsYWp3WWloN216R3lIajVQWW9UYzlSazZSQkVoeXYwNXJwTUNmQ2VhemprWHlDQ00zUnZ5N1RmN0RUUndScU5GUlRidnN1X0FScmMwWjJoaGk3VW05bkRGTHNPUGxqdWZTV0ZkdUlVS0lhelpBZGtlLTNERFFSUS1Ick5wSk9hMi1oUFdiUFh4RzVCYmgwSHZYeG5vUUVsNjJtZkRNOFdYWG5hNGltZEVYU1lZ?oc=5",
-      "date": "2026-11-22",
-      "source": "Google News"
-    },
-    {
-      "title": "Tỷ giá USD/VND tăng áp sát 26.000 đồng, lãi suất liên ngân hàng phân hóa - Tạp chí điện tử Thương Trường",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWC0yOVNvMGJYcXB2R3ZEVmlESnRjcFFpeWZPenFxUldUYzRMS0dpVHdYN0l4NUxaSDhSYXZGS2NKRXJOX2l5bzAyXzdjZDdpXzhoMXowcExJZXExbTJ5eGRteE5HdFc4VUJCb2wwYnNZbzRMU0JNSVJxWmNHZGNPQzFCUFA5ME9jOHNERzhOaDJoUEJ2ZFpEQ09YSTdwbXBteW0waDhBMFdQYi16UU8tOEJDcF8?oc=5",
-      "date": "2026-11-22",
-      "source": "Google News"
-    },
-    {
-      "title": "Tuần (16-20/11): Ngân hàng Nhà nước hút ròng 10.825 tỷ đồng, lãi suất qua đêm neo mức 4,5% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VeEktcUc3MUJBdng4T2ozT1hkQ19WdENZQnJkeUVkbzNfOWdlMWlpZ3ZUX0stbExiT0hFNklaNFl3U2FyYTBfMHpOS2lkLU9VbWl1Z3FQV1B4ZVZqM1g0emdKeTZtUUxvS2xiNWVn?oc=5",
-      "date": "2026-11-22",
-      "source": "Google News"
-    },
-    {
-      "title": "Lãi suất qua đêm hạ nhiệt, lượng vay liên ngân hàng tăng 17%: Bài toán kỳ hạn phía sau dòng vốn của 28 ngân hàng - VietnamBiz",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUTMtX3BUVHh1ZUNQN25PRVJsSkJaUWRZaW9kVWR0UU1IdGl6UjBUSnpNVVRfbnFveFlUOEsxdTl1bi1EenV5cFNfVVM0NXFDZnF6Y1dQOGtGdEpGbmVlV2lURDdrN2VtSGZheWNuclhub05oMTczaHZfempHMHV0TnhuNWhxSG00RTdxejVaR1ZhVE5hYm9BV1JFaFFxckVrY3hLMzFhbEtkQTJsUUdmUHV1b0w0NW9Ua3ItcUxNS0tIMFRXN0R2QThoN1dDYU4xVGhuNGdOOWw3YmUzLXJTYjJsUUhobnc3?oc=5",
-      "date": "2026-11-20",
-      "source": "Google News"
-    },
-    {
-      "title": "Hệ thống ngân hàng tiếp tục giảm lãi suất huy động, tạo dư địa giảm lãi vay - Nhịp sống kinh doanh",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWZ6QWxqbERCQjBibTM4clRhN2J1T0hPNXpHaWsxQTJTUDlzd2JTYVRtbGt2d0hFc2g4Z1BveG5RRFdfZl9SclFQSDczTERXWkxydG5UdjFYMjZ0MDhtRGZVTGZXNEItNDIxbVJBbTJILWlYcnpZbVktU0dJQ3ZNakZjdHBSY0sweTlmT01rRnc1YlFDUHpSVk5iTUFSTHE1TzRRMjJuU3ZTNGhXYlVjZ2NSZ2g?oc=5",
-      "date": "2026-11-20",
-      "source": "Google News"
-    },
-    {
-      "title": "Federal Reserve announces College Fed Challenge winners",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-      "date": "2026-11-20",
-      "source": "Federal Reserve"
     }
   ],
   "fxHistory": [
