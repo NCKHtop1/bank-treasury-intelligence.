@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-01T14:13:41.277Z",
+    "checkedAt": "2026-12-02T20:02:33.723Z",
     "tenors": [
       "ON",
       "1W",
@@ -2400,6 +2400,76 @@
       "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
       "quality": "public_observed",
       "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-01",
+      "tenor": "ON",
+      "rate_pct": 4.8,
+      "published_on": "2026-12-01",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-01",
+      "tenor": "1W",
+      "rate_pct": 4.89,
+      "published_on": "2026-12-01",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-01",
+      "tenor": "2W",
+      "rate_pct": 5.19,
+      "published_on": "2026-12-01",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-01",
+      "tenor": "1M",
+      "rate_pct": 6.72,
+      "published_on": "2026-12-01",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-01",
+      "tenor": "3M",
+      "rate_pct": 8.51,
+      "published_on": "2026-12-01",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-01",
+      "tenor": "6M",
+      "rate_pct": 6.6,
+      "published_on": "2026-12-01",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-01",
+      "tenor": "9M",
+      "rate_pct": 8.8,
+      "published_on": "2026-12-01",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
     }
   ],
   "marketQuotes": [
@@ -2450,15 +2520,15 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-11-30",
-      "value": 4.03,
+      "date": "2026-12-01",
+      "value": 4.02,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-11-27",
-      "value": 4.94,
+      "date": "2026-11-30",
+      "value": 4.93,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -2513,6 +2583,18 @@
   ],
   "news": [
     {
+      "title": "Ngân hàng Nhà nước tiếp tục bơm ròng, giảm áp lực lãi suất dịp cuối năm - Tin nhanh chứng khoán",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGExMGpLbFRUNGQ3enF6b05FVWdUNGNUYTFnVTh1dG5OVWtyb3pVck9ZTDB1Yjd1ZXBlYTBfa09HWDFPUC11WktUQVFJTkhET09ER2JhVlV3emtDdC1BMVZiNml4Y0Jycm9IckxWR2FiYThVNHZJRC00NG9QWHNtdHdhQmdxNUIyektwS3pRTU1xNnd4QWdmRGg3TXh1NmRfTWxzdjNFTDRZb3RkTUdwY2JfSDBtdUJsZ3dNRtIBuAFBVV95cUxNX1dHREhUMHB1ellpb01rME9EeFVKMmhwSnRsdGotLVJRLXhyX2FiNVNXbndJOVRKOEZyaXNSZ0txWldTUDczMlY3MlZBUU1nLWRfSFpJTmRjamRBMlhYenAzOU4wYmxta3NIRmdwQTVlR2hiZk9pTmhsd0ROUkNJaC1YR0hieGZCSlM2ZXVuNkdESk1UWTJPZXhwRlBFa1RrNGNNOC1fNHNrRWE3R3FrTnN2Nkp6QUhV?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News"
+    },
+    {
+      "title": "Can thiệp ngoại hối để bổ sung thanh khoản, lãi suất có giảm? - VietnamFinance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONjdydGtNUHRuanoySzFmeTJsSEJHRkQ1TWV0QXprX2pZRlY2UjlsSGtzZ0ZzczBwYThpQTk4RDVqVWZSdnBZTFpMcHc5ZkJUdFlJWjIyblI5WnJPejJ4ZTF6enFub3VvdTRCSXRZVnJMbmxVQjJ5MVpVUkt6QmpZVzZBQS1BWlU0ZnV3ZVBfN2tHVXh0SWJ0a2kzMFFxVEE?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News"
+    },
+    {
       "title": "Áp lực thanh khoản có thể gia tăng vào tháng 12, tỷ giá USD/VND tiếp tục chịu sức ép - Tạp chí điện tử Thương Trường",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOalhuaWJCXzlLTm11b19KNFhXSTBMdzlKT01YVmYzOHdLZlliTlZmVHQwX0VmTmxxSWJEcHRrYmxOVWdYSDdPMVAtcFhlaFk3MUY1WThMdGgtQktXQWRaTzdvaTFtVVJYbHBhdkpvX0o1VlBfdVFQZVl1dEw5QVNxZzJrckhTVUx2RngwTVVGZ2VnY3E4N2VLMDA2eEdpbVgtQjZRUVdoNm85X0JSYXdIOGJraEFvbFlMNk9oMUlmUzFYejQtSXc?oc=5",
       "date": "2026-12-01",
@@ -2533,6 +2615,18 @@
     {
       "title": "NHNN tiếp tục bơm gần 49.000 tỷ đồng vào hệ thống ngân hàng - Tạp chí Nhịp sống thị trường",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUGszR3RKSWFWSVppSnpENWhmQ0dFeTk0dkVqVE9wYXVWWm5MYS1xejdMaUJWbU1yQUN6UFF2YWRhQzlMYmFtM1kta21PNUFyWUN3SFJHTG50bmtvSWVSc0dZWWVZd1BTSUFoc21vS2tPYVRtUnVyaFhMNFNoQVExN3VscFBmV3BnWEhFVTRUVFNMcmtRLUllX3F3?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News"
+    },
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "date": "2026-12-01",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Giảm lãi suất cho vay: Ngân hàng đứng trước sức ép cân đối nguồn vốn - PetroTimes",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1R4dFpWQkJRTUtsWk5fTDdMOGp5RTZuRjdnQlg5bjA0OTc1TkhEU3Y5LTZZMU1rNVZIUDFxdFZlWTVuUWlZbER2cXZFV2xOSTEwTlNweWdtZ2RZMFMwT2FLR0dIdENJWkE0RDBKbUJrMV9TVkxqQndIVnlWYWt3MGtyU2pRVG55MTB2d3I3aFJZSDZ2cE1nV2R4amJmaWxOdlV0czVBdW9iQS1Oei01Wno4NnU0dw?oc=5",
       "date": "2026-12-01",
       "source": "Google News"
     },
@@ -2567,7 +2661,7 @@
       "source": "Google News"
     },
     {
-      "title": "Ngân hàng Nhà nước bơm ròng kỷ lục qua kênh OMO, lãi suất liên ngân hàng vẫn neo cao - baodautu",
+      "title": "Ngân hàng Nhà nước bơm ròng kỷ lục qua kênh OMO, lãi suất liên ngân hàng vẫn neo cao - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnlVcWYtRGFVUFo5LTJXX1NnS2kzdFhGSlR1YUxacUczcFRBRVJydm1ZNDV5WWpoQzNjaUhCMVo2V0ZqZWJVLXZ0SjRGakF4bjk0bU5XeWo4d1NOZUhvdWtTVmdRMVpvbGYtN1Vua0w5N09jbm8yMHQtOHpMMzZPVC1IMjdlV1lKMUprcU13QlRhSTlHNjNXSnNxUHBGSWRUZkphbmlFTzI0TTI2bF92V2xMYUdOWHc?oc=5",
       "date": "2026-11-30",
       "source": "Google News"
@@ -2606,30 +2700,6 @@
       "title": "Lãi suất tiếp tục xu hướng giảm - Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jSVZGZnMweVdYNE10M3RTd2FKN1BWX1ZWWFpHeDQ1LWpUNGZDdExDYjFHczJRWHVEdm5tY1NSX2JaaFNQY2lVVlhJOWNFSkhQd2NaLU15X1J4VkRRS3pBYWJpUHI?oc=5",
       "date": "2026-11-30",
-      "source": "Google News"
-    },
-    {
-      "title": "Tỷ giá trung tâm lập đỉnh mới; lãi suất liên ngân hàng vượt 9%/năm - Tin tức 24h",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR2NEQ19vSl9FXzg5UGNKZTdxTnRBUnJBUUV4WlBWWWc2VEdEdG9EaDRzWFktTUNkVDB4bVBkM3hjQV9fZDJlMEV4UDhHM0xKMXdZSGpBc0RGdEtzRUVHMmJya1N4WHlYN1FSWTd0eUttYWIyOGhBYVJXUDAxVk5XUkR6OGh3YzJPN1ZTNm41dUw3QWpNTmxmRmpMTFVkek0xM0ljenlRRTZFYXFMc3RaWEdncEQySk0?oc=5",
-      "date": "2026-11-29",
-      "source": "Google News"
-    },
-    {
-      "title": "NHNN bơm ròng gần 100 nghìn tỷ, lãi suất bắt đầu giảm rõ - Tạp chí Diễn đàn Doanh nghiệp",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnF5SkxHZkczUWNMaTk0U0t0cS1hOFU1U3Bra19tejlCdUdod1B5TUdxTzZncG53YXRoNGJEWko3QUdIekMycHNBS1pYakJ5Rk9IT3BTLW5mYXlYTEh0SDZtemd4VncwVVpzWmFHVG1HSWRpdE9xN3BEVzMwZTIwUU1HaHFRQjhpdThKYll3UUl4Z1NKY3hTbEZnM0hQckdW?oc=5",
-      "date": "2026-11-29",
-      "source": "Google News"
-    },
-    {
-      "title": "Ngân hàng Nhà nước Việt Nam bơm tiền lớn nhất gần 10 năm, hơn 76.000 tỷ đồng - Sputnik Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZHQ4VG5RVTByLVhIalJGakZrS1JvUFRacVpIX243UHJYbEVrUE1icGh3blpJbjl1MXlXZTMzRkFfY3hmbzl5TlJaaE50Qkg3RGUtbndlbl84WXZ4bzVJVTBhTV9oVlBjYklxSmsxamotUkp0RnlaeGxoMjlNU0NPZDBDcmZKRkxhZG1WRFFCLVNybkJLR0NJQ0xBSEUxcDVtb0JabTFzTk1ob1ZzZjEtdlhYcFN3Nms?oc=5",
-      "date": "2026-11-29",
-      "source": "Google News"
-    },
-    {
-      "title": "Phiên 27/11: Ngân hàng Nhà nước bơm ròng 76.000 tỷ đồng, lãi suất qua đêm neo 3,83% - nguoiquansat.vn",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcXZZN2NXQzV2aWNXY3hwWnlUekx2clB6UlIzSldFYTFsWUEzM2FOdUR2clJvOU0zN1BwY3NTWlRFQWMzN0xUMlRqX01UTndoaEtVLU9wcU9CX3QtajBGdXRyR3FsR2MzVnZTa0IwVHllQUhKcEtiRzc0aGZTQjIxMThKLUUtQWhWSDgtZ3NMTU80MTNwRjZVamtjVFRObjcyMVVYYnhYczNid2ZVUThEYlZvQmJ3ZWM?oc=5",
-      "date": "2026-11-28",
       "source": "Google News"
     }
   ],
