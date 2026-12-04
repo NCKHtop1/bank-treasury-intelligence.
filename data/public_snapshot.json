@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-03T23:43:37.258Z",
+    "checkedAt": "2026-12-04T12:55:07.011Z",
     "tenors": [
       "ON",
       "1W",
@@ -2470,6 +2470,146 @@
       "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
       "quality": "public_observed",
       "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-02",
+      "tenor": "ON",
+      "rate_pct": 4.15,
+      "published_on": "2026-12-02",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-02",
+      "tenor": "1W",
+      "rate_pct": 4.73,
+      "published_on": "2026-12-02",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-02",
+      "tenor": "2W",
+      "rate_pct": 4.93,
+      "published_on": "2026-12-02",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-02",
+      "tenor": "1M",
+      "rate_pct": 6.89,
+      "published_on": "2026-12-02",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-02",
+      "tenor": "3M",
+      "rate_pct": 7.61,
+      "published_on": "2026-12-02",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-02",
+      "tenor": "6M",
+      "rate_pct": 7.15,
+      "published_on": "2026-12-02",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-02",
+      "tenor": "9M",
+      "rate_pct": 7.85,
+      "published_on": "2026-12-02",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-03",
+      "tenor": "ON",
+      "rate_pct": 5.24,
+      "published_on": "2026-12-03",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-03",
+      "tenor": "1W",
+      "rate_pct": 5.16,
+      "published_on": "2026-12-03",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-03",
+      "tenor": "2W",
+      "rate_pct": 5.67,
+      "published_on": "2026-12-03",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-03",
+      "tenor": "1M",
+      "rate_pct": 6.61,
+      "published_on": "2026-12-03",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-03",
+      "tenor": "3M",
+      "rate_pct": 7.8,
+      "published_on": "2026-12-03",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-03",
+      "tenor": "6M",
+      "rate_pct": 7.58,
+      "published_on": "2026-12-03",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-03",
+      "tenor": "9M",
+      "rate_pct": 7.85,
+      "published_on": "2026-12-03",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
     }
   ],
   "marketQuotes": [
@@ -2583,6 +2723,18 @@
   ],
   "news": [
     {
+      "title": "Công cụ hỗ trợ thanh khoản của Ngân hàng Nhà nước: Nhóm cổ phiếu nào hưởng lợi? - Tin nhanh chứng khoán",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUtGWFlfb3B4X0lPZld5c2E5LU1ta3hZQXRrT0NXcWN6TTlqRXJRWFhHZTBxT0JTcERMamZXWGlBLXczUWtCUndKalBTY2xJU1RYcnVvR3lZczUteEQyV01lWDdWbEU1TDBaRTduVno5Nm1iblFmSzlSeVEzaHlpRHE0dHRpWDZyNllBYktrakR4ZUNEcTZvdGJKN25DemRWQUd4TWlTekJTLWlxS3lpbm5veTB0UktBVlZGM0FERDh4Z9IBwgFBVV95cUxQRUtGWFlfb3B4X0lPZld5c2E5LU1ta3hZQXRrT0NXcWN6TTlqRXJRWFhHZTBxT0JTcERMamZXWGlBLXczUWtCUndKalBTY2xJU1RYcnVvR3lZczUteEQyV01lWDdWbEU1TDBaRTduVno5Nm1iblFmSzlSeVEzaHlpRHE0dHRpWDZyNllBYktrakR4ZUNEcTZvdGJKN25DemRWQUd4TWlTekJTLWlxS3lpbm5veTB0UktBVlZGM0FERDh4Zw?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News"
+    },
+    {
+      "title": "Tỷ giá tiếp tục lên mức cao kỷ lục, NHNN phát tín hiệu sẵn sàng can thiệp - Tin tức 24h",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDJrRkRsZV9XUTA0ZTdXbWNpZXpCalQyTUluRmhnRGl0UUFwSXFTNy1QbzZFTU9WempjWTg3d1VLaWpWYWhDQ25CVnpKZEMweV9FQ3hPcEF6YzFrQ2J2dXo5eXY1eTM4TU9wejBoSk1WenlHTHJIWkFqV2JMQTJ4YXlLWXVEZUdWdWtUQnlydnVZNGFvWFhwcHNXRjJ2aXB4X2ktRU5KZTdJYWRDYmlSTVhyc1FMa2JtT0oxZEJBS2xmZw?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News"
+    },
+    {
       "title": "Tỷ giá USD bất ngờ tăng vọt, chuyện gì đang xảy ra? - CafeF",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVHdPQVBZQktIOXNQS2xNT2l1dWZYZlJVdmVHUnZqT3JDTV92UnFmVURibmhsdnBTbmVXZjVkdmxxMlBkdmdPYUhyM1V4LVFvSTAwVlpSWG5zX1ZwVkNyaTJic0FZOGlUUlJuUWdBdTJjQ0lJWHJmdU1rc2F0MTF4VHNCMW1IamtpWU1JRHZ0ekg0THc?oc=5",
       "date": "2026-12-03",
@@ -2687,18 +2839,6 @@
     {
       "title": "NHNN bơm ròng 120.000 tỷ đồng trong tuần, lãi suất liên ngân hàng vẫn ở mức cao - Investing.com Việt Nam",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRFBOV25JYkhnS0RVWm5VZC1BRHZxT1JuekJNMTRaMGxLc1pWM0dCenJRT01WZUlBUnVZckFqdjN4YkZlWUJvTXJHdHlGdUdPWWlqckllTXRZelk5QTZXUm0tUDgxbmlhUzhSNGlQczI1YmVwUnNfWXkyVW9DVGQyekdDZkNOM0loWFZuV2g1WTdVRVppRHhIT3NMaHlqaEZnYzktNFJ5OXVlZE1venZFakNiQTdSOGlBMHhVemtoeWZNRmc0VUZn?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News"
-    },
-    {
-      "title": "Tiền nhiều mà vẫn khát - 24HMoney",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sZ0d1RC1PZEhDVnBucjFkQUN2NXZDc3pLLWdYZXg5TUxDVTVnb0lKRWhDNXdZelhrUWIzaUdVUmVZNnI4dWlJNTM1VEp4a1hJbmxmMFJ0aV9TVGRaa3dGUW9hTk5Td2Z2WlNhRFpBWGEwUQ?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News"
-    },
-    {
-      "title": "Phiên 30/11: Ngân hàng Nhà nước bơm ròng 21.090 tỷ đồng, lãi suất qua đêm neo 6,1% - nguoiquansat.vn",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHAyUFh6MF9sQXM3SVhuTFhmZ18yRjVScDJPMFNCcm5zaFROZWs5b2tVLTdHMkVNTHZiRThQaFowVjJlb2hEVjUzTWZRZWItZEIwR1JmUUpQWlNoVlQxdEhYUnVqLVprUlBfNm9zYkxkOG81Mm1ZYzlJMkR6MWFBMFRXYjI2ako5aGw4a0JTVkxCZTFxRXBCdVhhVmdyUWRxRTRZRmE4REk2N1kydWtuWGpEV0pDZw?oc=5",
       "date": "2026-11-30",
       "source": "Google News"
     }
