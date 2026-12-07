@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-04T12:55:07.011Z",
+    "checkedAt": "2026-12-07T06:09:52.602Z",
     "tenors": [
       "ON",
       "1W",
@@ -2660,15 +2660,15 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-02",
-      "value": 3.99,
+      "date": "2026-12-03",
+      "value": 3.93,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-02",
-      "value": 5.07,
+      "date": "2026-12-03",
+      "value": 5.08,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -2723,6 +2723,54 @@
   ],
   "news": [
     {
+      "title": "Lãi suất liên ngân hàng hạ nhiệt - CafeF",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSUXB5UHpjM1d6dXR2ZzloM0p0cEFGR0pEYVptWkg2a3hPSDh6TldfN2tGaFlTRUtmdTJrNlhEVDNVeGt0UnpPWExCWl9rSzJNbE9WOXBRdGRzdmpKWVVCbHlLRUd5ZXluTWZyWjNmblhCdlJNRFBCVmVDY1I?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News"
+    },
+    {
+      "title": "Vốn liên tục được bơm, lãi suất ngân hàng ra sao? - CafeLand",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZk9yTGxmYk5aVUM3SXg4b2ZrY01WcmVWbnViWXRRQ0J6RjdXbHhmeG45SWxpMk8zYUpfVV9qNFdWYTBBbkgySHFwLXZiVXNncWhxZlQtLW5mRElhUlcxU2Zxbm1VVnhUOEd4VnBWS0EtdDhJSkhZbF9ZbFlzMGlROHVSVWRjbXBvcWU5a0hGUFA?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News"
+    },
+    {
+      "title": "Tuần 30/11-4/12: Ngân hàng Nhà nước quay đầu hút ròng 11.200 tỷ đồng, lãi suất qua đêm neo mức 4,5% - Người Quan Sát",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdS1YN01aX1FvM1ppLVRvYUJUdkNfS0o4My1FYV9uY0VobENqOTlpdHBfbWd1VDA1bHh1RF9vTzRSUGFPZVQ2TDl5aE5qYllMQWQ0RDFlWFVhVWR6bFJheHJkVGdrVExxYmxESUZBY2kwbHB6VXRrLTJ1T3VIZ0pzc29penBxaDVwbzh6N3V1LW5VdFMyNS1oMlgxT3NOY085djhtbzNDWFpJekxRYzloeGZEdFhJOEZKZ3ZzN3VwWmdrb1VJempmVk5BbXo?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News"
+    },
+    {
+      "title": "Tuần 30/11-04/12: NHNN trở lại rút ròng hơn 11,200 tỷ - Vietstock",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0tCVGxFMENyZzRRdHFIQXFSMVQ0ZHVIeWtmTnl3NFFvdlEtZkJ6NWVCTy1ydHk1LVRrSGg5Zk9uODMta0hLaW5DVFpjZlBXZk1FbWpSWGpfYjBLSmUycTdReE9Qbzh5cGt4bkx0RUg3cnZPQl9NbWFLY1BxdzFFakM5WkhDUzZubGtqakNPU2xkcm5iTjZ4Ujhn?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News"
+    },
+    {
+      "title": "SBV tiếp tục FX Swap: Bao giờ ngân hàng mua được USD giao ngay? - MoneyF",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU3Jfb2xnNlNZVnRDQjhwWTNyeW4yMV9PT0RUYzA1RDFSbW5xREI1dnQ4ZlNLay0xWGlBdWRYekhZeHBVSW1aMHVOSld0S1RlTXl3bWpYSUJweFFKZU5aVlFOakItNFVfTS1wNW5IWGJfa2tRemhyVmlpdjFjNW1rWXltcw?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News"
+    },
+    {
+      "title": "Trước kỳ họp tháng 12 của Fed, NHNN tiếp tục hoán đổi ngoại tệ kỳ hạn 6 tháng thêm 2 tỷ USD Theo Vietstock - Investing.com Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRWRRNHVvUk9SeHZnWHRsQXJocmpLT3Q4ME54UjNWMk1jVDVJVEV4YUVkNDBUak1CeFFyWnp3WmttM3NqdjZqWVRybGtrb2VnR1Q1cFRNOUZVd3Q3SEpGeE5pYmpUYWpndXNCbXFlUzkzQjkzRnZsYlZydTgzNkZjNzJwY3BNOG9PS1JiR2tQU09PVFFGbVFxUzFfTktrM25HZUZ2c0RTZkxzakdyN1A5SkdlTEhYWjdjRjBvUU1Fc0JielBTUlRPQjdTa3Via19rRU5jV3EzSHc?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News"
+    },
+    {
+      "title": "Tuần 30/11-4/12: Ngân hàng Nhà nước quay đầu hút ròng hơn 11.200 tỷ đồng, lãi suất qua đêm neo mức 4,5% - Người Quan Sát",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNnk2ajhJUDc0RGQzSnUzR1Rpdmxrb2dIRTJVemdXZS1yaE9KNThCTXFtY3NvUzNFRU1RSlhIaXptX2lRaUV6U0E5Yng2amczNXM2ZDFBZTFmcVpja0V3N1ktX2NZVWJ0c0hYYjBCdkJzUlBjV1ExQ3lVVVBFdV9rUDNmSy14aU9mNG05V2hpbm9fYloxbWFHeklXa3VEd1V5NlczblZIZDZkb1h2MkJwMklqV1BrV3oxLXBmUkgzUUVKQXhRakdoRlNzMHZOME1TU2c?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News"
+    },
+    {
+      "title": "Lãi suất cho vay khó giảm sâu, áp lực vốn cuối năm gia tăng - Tạp chí Thương trường",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbmo0eVFxdUF6alVNWTU0a3NHZ001UHd1bVNFUjlQSWZ0UG5pNl9IdE5neW5yTE9jRFpkdF9RQ05CeTdIX0FYRWVwUmh6czVJZmFYUXVMZFBLTlhpRGVfWkw4NlFwV0xCam1MT0xSLVFNZTVLVzRLY1QtZjVrbmotaWg2cDM5SjBGY0YySml4akp5RUpsY1Y2VERKanJWU3V3ZWRJTWdn?oc=5",
+      "date": "2026-12-06",
+      "source": "Google News"
+    },
+    {
       "title": "Công cụ hỗ trợ thanh khoản của Ngân hàng Nhà nước: Nhóm cổ phiếu nào hưởng lợi? - Tin nhanh chứng khoán",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUtGWFlfb3B4X0lPZld5c2E5LU1ta3hZQXRrT0NXcWN6TTlqRXJRWFhHZTBxT0JTcERMamZXWGlBLXczUWtCUndKalBTY2xJU1RYcnVvR3lZczUteEQyV01lWDdWbEU1TDBaRTduVno5Nm1iblFmSzlSeVEzaHlpRHE0dHRpWDZyNllBYktrakR4ZUNEcTZvdGJKN25DemRWQUd4TWlTekJTLWlxS3lpbm5veTB0UktBVlZGM0FERDh4Z9IBwgFBVV95cUxQRUtGWFlfb3B4X0lPZld5c2E5LU1ta3hZQXRrT0NXcWN6TTlqRXJRWFhHZTBxT0JTcERMamZXWGlBLXczUWtCUndKalBTY2xJU1RYcnVvR3lZczUteEQyV01lWDdWbEU1TDBaRTduVno5Nm1iblFmSzlSeVEzaHlpRHE0dHRpWDZyNllBYktrakR4ZUNEcTZvdGJKN25DemRWQUd4TWlTekJTLWlxS3lpbm5veTB0UktBVlZGM0FERDh4Zw?oc=5",
       "date": "2026-12-04",
@@ -2731,6 +2779,18 @@
     {
       "title": "Tỷ giá tiếp tục lên mức cao kỷ lục, NHNN phát tín hiệu sẵn sàng can thiệp - Tin tức 24h",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDJrRkRsZV9XUTA0ZTdXbWNpZXpCalQyTUluRmhnRGl0UUFwSXFTNy1QbzZFTU9WempjWTg3d1VLaWpWYWhDQ25CVnpKZEMweV9FQ3hPcEF6YzFrQ2J2dXo5eXY1eTM4TU9wejBoSk1WenlHTHJIWkFqV2JMQTJ4YXlLWXVEZUdWdWtUQnlydnVZNGFvWFhwcHNXRjJ2aXB4X2ktRU5KZTdJYWRDYmlSTVhyc1FMa2JtT0oxZEJBS2xmZw?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News"
+    },
+    {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "date": "2026-12-04",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Công cụ hỗ trợ thanh khoản của Ngân hàng Nhà nước: Nhóm cổ phiếu nào hưởng lợi? - Tin nhanh chứng khoán",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOW9seVdNU3NSUmlzOW1ldm5CdzRIZFlVeFdRYjNRTWpTWFpsZGJCVXVuSjMzWXI2akVNTUxEZGVMb25Mblg3cWtSUWh4R2hUN1Bwc1hmTUVWVzJQODlJeThWQmk1clllSkl6WUt3M216RU9KV2ltbjJLSExvNk85VGVIdHlLeldVd0trdXlZQlNudWRja0Qtd01zSTJ0Ym5FUUdVQXRlcHZrcDZoWDd5M0ZreklFMl8zN2FKdnBoaVFnRDlha0HSAcIBQVVfeXFMUEVLRlhZX29weF9JT2ZXeXNhOS1NbWt4WUF0a09DV3Fjek05akVyUVhYR2UwcU9CU3BETGpmV1hpQS13M1FrQlJ3SmpQU2NsSVNUWHJ1b0d5WXM1LXhEMldNZVg3VmxFNUwwWkU3blZ6OTZtYm5RZks5UnlRM2h5aURxNHR0aVg2cjZZQWJLa2pEeGVDRHE2b3RiSjduQ3pkVkFHeE1pU3pCUy1pcUt5aW5ub3kwdFJLQVZWRjNBREQ4eGc?oc=5",
       "date": "2026-12-04",
       "source": "Google News"
     },
@@ -2780,66 +2840,6 @@
       "title": "NHNN tiếp tục bơm gần 49.000 tỷ đồng vào hệ thống ngân hàng - Tạp chí Nhịp sống thị trường",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUGszR3RKSWFWSVppSnpENWhmQ0dFeTk0dkVqVE9wYXVWWm5MYS1xejdMaUJWbU1yQUN6UFF2YWRhQzlMYmFtM1kta21PNUFyWUN3SFJHTG50bmtvSWVSc0dZWWVZd1BTSUFoc21vS2tPYVRtUnVyaFhMNFNoQVExN3VscFBmV3BnWEhFVTRUVFNMcmtRLUllX3F3?oc=5",
       "date": "2026-12-01",
-      "source": "Google News"
-    },
-    {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "date": "2026-12-01",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Giảm lãi suất cho vay: Ngân hàng đứng trước sức ép cân đối nguồn vốn - PetroTimes",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1R4dFpWQkJRTUtsWk5fTDdMOGp5RTZuRjdnQlg5bjA0OTc1TkhEU3Y5LTZZMU1rNVZIUDFxdFZlWTVuUWlZbER2cXZFV2xOSTEwTlNweWdtZ2RZMFMwT2FLR0dIdENJWkE0RDBKbUJrMV9TVkxqQndIVnlWYWt3MGtyU2pRVG55MTB2d3I3aFJZSDZ2cE1nV2R4amJmaWxOdlV0czVBdW9iQS1Oei01Wno4NnU0dw?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News"
-    },
-    {
-      "title": "Tỷ giá và lãi suất liên ngân hàng nhích tăng - thitruongtaichinhtiente.vn",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVgxWWdtLUJoQ0hJcjgyalFmX3ZQV3M2WUdjMWNOTjVVQUNWZTEzR1RVNWdhVnY2a29jb0Z5cW5vSVpxVUt2SXZsSzQwRXpRUmZLMXRybmNoS09FcGV5MTlkdWMtSFJQaEZXVmxJVnl3V3VEeGF5STM2Y2w0dk4zTTVTRFBHX1BQZno4S05TS0F6MDVp?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News"
-    },
-    {
-      "title": "Ngân hàng Nhà nước bơm ròng hơn 120.000 tỷ đồng trong tuần 23/11 - 27/11 - Nhịp sống kinh doanh",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanI1S3NuWTVaSHByTmtfREJlMGozNE5oZXZnMkJaY2lrN3BySVVJeGdZbkhhTVhEWTlONUM0aDhPcENwcG1MYzBMb21taGR1Q0M5QnJtSXk2TzlxRjFzYXlNdmJockNUUmsxVVVaZGlqMmhURVQ4eWE5TjFmRnY2aVFTSFk4MkN5RHlTRHJjcVZscmU5MWkxcHRHRzFydV84QVZ4c2pXc3ZKUFZiSGc?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News"
-    },
-    {
-      "title": "Cú hích thanh khoản từ Ngân hàng Nhà nước trước cao điểm cuối năm - Tạp chí Doanh nhân trẻ",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3cxMkZuZHlkcWZERDZ3VGFJSnF6dFRiRk11MjdzV1BlalJZQTNENVJaZF9VQmtnaE1EaGhTT1NUTWJlbDVvQTJ5Rzg3R2ZBWVk3QV9vSXFvVlBGRGpLUUR4Y0dEcFJkNEhJdlBULUlZejFUSDh3TXFqalloQWhLR1g5anB4RmhZU2doTFFQY3RncDFydGpaTUxZUFR5RG5UTUJhZEkwMDZFa3BN?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News"
-    },
-    {
-      "title": "NHNN bơm ròng kỷ lục khi lãi suất qua đêm tăng lên trên 6,1% tuần qua - VietnamBiz",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVk5dVhZdjZrd3JlUEp4YmZGNFg3dTBjdS1za2tLeUdaOXp5MTI0eDNpb0VGdGdLZ0lFQzlQNHV5RmhPQW5icXdDQ1A4NWVPMHZubzdWMmxWazh6WHJtNFZ6ejJ6NlctUnE4TWFlV3dyMVVNRlFWTDl2cFJkc2hIX19fZ0hWNk5jbWEteFJaT29rNThXSXU1dGh1LWYzNjVmVy16Yk5VN3VwM3dEZWR3?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News"
-    },
-    {
-      "title": "Lãi suất liên ngân hàng tăng mạnh, NHNN bơm ròng hơn 120.000 tỷ đồng - Hangthat.vn",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMWlnZ0xzeXlpU2c2Q2c3bEJMaEFEMjhoWDM4RTdWM2lNM3RscGVvUXMybGd1RlBQd0ROWTVqaVVPVWVnS3lWQk4zT3FfaXpoYlcwMVcxOWxEY1NDTUdWaDRXeDJDcHpEdmRVakdHS0ZLbWtLZlVlRTRvTXE2VDNEc2E0X3J5eWFtb0tUMDNkTG5OS01BVTZrbXpvNGlFd0pFV0k4QlNReUZzbHI1MlNkOUVCeUN5Q3NabmdCU3JoTW4?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News"
-    },
-    {
-      "title": "Ngân hàng Nhà nước bơm ròng kỷ lục qua kênh OMO, lãi suất liên ngân hàng vẫn neo cao - Baodautu.vn",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnlVcWYtRGFVUFo5LTJXX1NnS2kzdFhGSlR1YUxacUczcFRBRVJydm1ZNDV5WWpoQzNjaUhCMVo2V0ZqZWJVLXZ0SjRGakF4bjk0bU5XeWo4d1NOZUhvdWtTVmdRMVpvbGYtN1Vua0w5N09jbm8yMHQtOHpMMzZPVC1IMjdlV1lKMUprcU13QlRhSTlHNjNXSnNxUHBGSWRUZkphbmlFTzI0TTI2bF92V2xMYUdOWHc?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News"
-    },
-    {
-      "title": "NHNN bơm tiền mạnh nhất gần 10 năm, lãi suất liên ngân hàng diễn biến ra sao? - MoneyF",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3lTN1VIMzN4UmVEQzFhWWE3cmNGVTVnVm9sem1MaEZqSGxSUWdtMDdNSnZOSE9EaWJibkZHWFJ6YnlDSzNkQ2J3bFNja3drVHNyQ0NNc05TX3F6NFZ1V3NFZ05SaGZtcExoSHJjTjhwd3gtbkhoUmxMcEZmY0hfM0JNQQ?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News"
-    },
-    {
-      "title": "NHNN bơm ròng 120.000 tỷ đồng trong tuần, lãi suất liên ngân hàng vẫn ở mức cao - Investing.com Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRFBOV25JYkhnS0RVWm5VZC1BRHZxT1JuekJNMTRaMGxLc1pWM0dCenJRT01WZUlBUnVZckFqdjN4YkZlWUJvTXJHdHlGdUdPWWlqckllTXRZelk5QTZXUm0tUDgxbmlhUzhSNGlQczI1YmVwUnNfWXkyVW9DVGQyekdDZkNOM0loWFZuV2g1WTdVRVppRHhIT3NMaHlqaEZnYzktNFJ5OXVlZE1venZFakNiQTdSOGlBMHhVemtoeWZNRmc0VUZn?oc=5",
-      "date": "2026-11-30",
       "source": "Google News"
     }
   ],
