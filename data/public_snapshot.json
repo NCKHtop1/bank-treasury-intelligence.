@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-08T09:46:59.969Z",
+    "checkedAt": "2026-12-08T21:44:18.987Z",
     "tenors": [
       "ON",
       "1W",
@@ -2680,6 +2680,76 @@
       "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
       "quality": "public_observed",
       "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-07",
+      "tenor": "ON",
+      "rate_pct": 4.05,
+      "published_on": "2026-12-07",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-07",
+      "tenor": "1W",
+      "rate_pct": 4.4,
+      "published_on": "2026-12-07",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-07",
+      "tenor": "2W",
+      "rate_pct": 4.82,
+      "published_on": "2026-12-07",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-07",
+      "tenor": "1M",
+      "rate_pct": 7.1,
+      "published_on": "2026-12-07",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-07",
+      "tenor": "3M",
+      "rate_pct": 7.4,
+      "published_on": "2026-12-07",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-07",
+      "tenor": "6M",
+      "rate_pct": 8.27,
+      "published_on": "2026-12-07",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-07",
+      "tenor": "9M",
+      "rate_pct": 8.8,
+      "published_on": "2026-12-07",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
     }
   ],
   "marketQuotes": [
@@ -2730,14 +2800,14 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "value": 3.91,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "value": 5.01,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
@@ -2801,6 +2871,18 @@
     {
       "title": "Lãi suất huy động neo cao cuối năm, chuyên gia dự báo xu hướng 2027 - Báo Dân trí",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWt3TWtpZG05UFVGR2tyN2NBb0JGTTdIeWNtZEZmaTNVSnA4YjBiaWE3REQxb3VEWFp2V3gxOFdPbFVkOHRPU2RoUzJDazliN1VjOGtMWjZrUWxyUnp6aWVhdlIxcFFGeDlzU3dHSmkwMTZmZ2k5cDF3MWpxZ1VKTGtZQkJ5MndLa1E1RlE4OHVSb3hza0VRQjZKUVo1THJuakNuZ1NVNE9zdl9VNk4xeVBGam11Y0hjTjdqOWRB?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News"
+    },
+    {
+      "title": "Ngân hàng hạ dự báo lạm phát, nâng kỳ vọng tỷ giá và lãi suất liên ngân hàng tháng 12 - Nhịp sống kinh doanh",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPckNQN001REtGX01sNEQ2Y1ZYQkN5WE5sUWY4dWFRTjExQ2ZtUGs4aTB1dFZ5ZmdzcXo5bHdUOFNlMmM5c0FlVE42RjA5NTRmY2RLMmV3RE8tdWxlMy1BQ0RVRkZxVXpUYlRwWlVLR1lIMVQtS2dIbFQ3c1VPR2Rfa0lISzY3RGJHMlltbG93ZEdpempESUpQU1ZmUUpyZTJvc25NU2MxRlY4R3c5Vlk2dGNMMGo2MUtQSUZyRUs1M3FOdw?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News"
+    },
+    {
+      "title": "Phiên 8/12: NHNN hút ròng 8.269 tỷ đồng, lãi suất qua đêm neo mức 4% - Người Quan Sát",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREVDOWJmcnRRa1cyQ3pOV1dVekU5emF6Zlp1bkZNa2FOTEg3UzFpQjdOT3UyTGNqN3dpM3V1RHZXZVhXVUZoZFZIc1p2bU5SYlF4bndyRWxMNDBXOENtMC05UFdTcEtVajYyZTFTYjhIY0FQLXljX19wWVJTa0F1bXljWkpXY1FSVENWd2dTOEdQWk5MWGMzaTZQU0s0d253OWhB?oc=5",
       "date": "2026-12-08",
       "source": "Google News"
     },
@@ -2898,18 +2980,6 @@
       "title": "Vốn liên tục được bơm, lãi suất ngân hàng ra sao? - Tạp chí Diễn đàn Doanh nghiệp",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYS1ZWDhtOWNzU2dpX05CUzhRcTFmZ3MxX3pmcl96MHRoS3dDZHBpck95akYza01JNGs4a2J3bnd3Z1BlUkhJQjJkc1RKVm1rcE44SmxPVTdyM3pXSkg3VGM4ZGQ3aXl4MUFWZTE3VkFkZnNjdkxpU3M3VnVzUmEwaW03OGtrMHJfLWQtMG9kQUZ2M1JhZlE?oc=5",
       "date": "2026-12-05",
-      "source": "Google News"
-    },
-    {
-      "title": "Công cụ hỗ trợ thanh khoản của Ngân hàng Nhà nước: Nhóm cổ phiếu nào hưởng lợi? - Tin nhanh chứng khoán",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUtGWFlfb3B4X0lPZld5c2E5LU1ta3hZQXRrT0NXcWN6TTlqRXJRWFhHZTBxT0JTcERMamZXWGlBLXczUWtCUndKalBTY2xJU1RYcnVvR3lZczUteEQyV01lWDdWbEU1TDBaRTduVno5Nm1iblFmSzlSeVEzaHlpRHE0dHRpWDZyNllBYktrakR4ZUNEcTZvdGJKN25DemRWQUd4TWlTekJTLWlxS3lpbm5veTB0UktBVlZGM0FERDh4Z9IBwgFBVV95cUxQRUtGWFlfb3B4X0lPZld5c2E5LU1ta3hZQXRrT0NXcWN6TTlqRXJRWFhHZTBxT0JTcERMamZXWGlBLXczUWtCUndKalBTY2xJU1RYcnVvR3lZczUteEQyV01lWDdWbEU1TDBaRTduVno5Nm1iblFmSzlSeVEzaHlpRHE0dHRpWDZyNllBYktrakR4ZUNEcTZvdGJKN25DemRWQUd4TWlTekJTLWlxS3lpbm5veTB0UktBVlZGM0FERDh4Zw?oc=5",
-      "date": "2026-12-04",
-      "source": "Google News"
-    },
-    {
-      "title": "Tỷ giá tiếp tục lên mức cao kỷ lục, NHNN phát tín hiệu sẵn sàng can thiệp - Tin tức 24h",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDJrRkRsZV9XUTA0ZTdXbWNpZXpCalQyTUluRmhnRGl0UUFwSXFTNy1QbzZFTU9WempjWTg3d1VLaWpWYWhDQ25CVnpKZEMweV9FQ3hPcEF6YzFrQ2J2dXo5eXY1eTM4TU9wejBoSk1WenlHTHJIWkFqV2JMQTJ4YXlLWXVEZUdWdWtUQnlydnVZNGFvWFhwcHNXRjJ2aXB4X2ktRU5KZTdJYWRDYmlSTVhyc1FMa2JtT0oxZEJBS2xmZw?oc=5",
-      "date": "2026-12-04",
       "source": "Google News"
     }
   ],
