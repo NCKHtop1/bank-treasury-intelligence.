@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-07T20:29:20.769Z",
+    "checkedAt": "2026-12-08T09:46:59.969Z",
     "tenors": [
       "ON",
       "1W",
@@ -2737,8 +2737,8 @@
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-03",
-      "value": 5.08,
+      "date": "2026-12-04",
+      "value": 5.01,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -2792,6 +2792,18 @@
     }
   ],
   "news": [
+    {
+      "title": "Thị trường chờ phép thử lãi suất sau Tết - Baodautu.vn",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03VjNzTWFSc0tTeWtISGxRYm9UaW00Zmo1Mmlyak5nLTBDVE12QjFUMmxaUWN5Z05TSTlpUWtDbkZpV0V4SmNWanNidlQ4NUtxTkE4dDFybEcwX1dEeDN2M05ZTXUzYTlyNURBOUY3cDBWODZCOGtIR0ZCZkFLQQ?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News"
+    },
+    {
+      "title": "Lãi suất huy động neo cao cuối năm, chuyên gia dự báo xu hướng 2027 - Báo Dân trí",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWt3TWtpZG05UFVGR2tyN2NBb0JGTTdIeWNtZEZmaTNVSnA4YjBiaWE3REQxb3VEWFp2V3gxOFdPbFVkOHRPU2RoUzJDazliN1VjOGtMWjZrUWxyUnp6aWVhdlIxcFFGeDlzU3dHSmkwMTZmZ2k5cDF3MWpxZ1VKTGtZQkJ5MndLa1E1RlE4OHVSb3hza0VRQjZKUVo1THJuakNuZ1NVNE9zdl9VNk4xeVBGam11Y0hjTjdqOWRB?oc=5",
+      "date": "2026-12-08",
+      "source": "Google News"
+    },
     {
       "title": "Lãi suất liên ngân hàng hạ nhiệt - CafeF",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSUXB5UHpjM1d6dXR2ZzloM0p0cEFGR0pEYVptWkg2a3hPSDh6TldfN2tGaFlTRUtmdTJrNlhEVDNVeGt0UnpPWExCWl9rSzJNbE9WOXBRdGRzdmpKWVVCbHlLRUd5ZXluTWZyWjNmblhCdlJNRFBCVmVDY1I?oc=5",
@@ -2871,9 +2883,21 @@
       "source": "Google News"
     },
     {
+      "title": "Trước kỳ họp tháng 12 của Fed, NHNN tiếp tục hoán đổi ngoại tệ kỳ hạn 6 tháng thêm 2 tỷ USD - Vietstock",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOGl4Rk02aTgtaVRETTE4RDNuVmZva29ab0o5dm93WExINFNDdnEwQlMtdXpDelhLbU1kTmtlRUJOV0x4MjhKeGxvZzRhQnVFMmpYRFYzcFpzUFZsTzVubURYYXJzYzhZZFROZXpLcS1SMlJEOE9BS0tIblN2dkREV0tlRGR4WkVleERvSHozQmJFeG9NTEhiYjRJaXJ5alNvNXZjcTFHN0N4MlN3Um5JUVMtdTJjbVMwQjVLS0J1Z2hzcmRsemJ4MEU4bjlBdmhl?oc=5",
+      "date": "2026-12-07",
+      "source": "Google News"
+    },
+    {
       "title": "Lãi suất cho vay khó giảm sâu, áp lực vốn cuối năm gia tăng - Tạp chí Thương trường",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbmo0eVFxdUF6alVNWTU0a3NHZ001UHd1bVNFUjlQSWZ0UG5pNl9IdE5neW5yTE9jRFpkdF9RQ05CeTdIX0FYRWVwUmh6czVJZmFYUXVMZFBLTlhpRGVfWkw4NlFwV0xCam1MT0xSLVFNZTVLVzRLY1QtZjVrbmotaWg2cDM5SjBGY0YySml4akp5RUpsY1Y2VERKanJWU3V3ZWRJTWdn?oc=5",
       "date": "2026-12-06",
+      "source": "Google News"
+    },
+    {
+      "title": "Vốn liên tục được bơm, lãi suất ngân hàng ra sao? - Tạp chí Diễn đàn Doanh nghiệp",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYS1ZWDhtOWNzU2dpX05CUzhRcTFmZ3MxX3pmcl96MHRoS3dDZHBpck95akYza01JNGs4a2J3bnd3Z1BlUkhJQjJkc1RKVm1rcE44SmxPVTdyM3pXSkg3VGM4ZGQ3aXl4MUFWZTE3VkFkZnNjdkxpU3M3VnVzUmEwaW03OGtrMHJfLWQtMG9kQUZ2M1JhZlE?oc=5",
+      "date": "2026-12-05",
       "source": "Google News"
     },
     {
@@ -2886,30 +2910,6 @@
       "title": "Tỷ giá tiếp tục lên mức cao kỷ lục, NHNN phát tín hiệu sẵn sàng can thiệp - Tin tức 24h",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDJrRkRsZV9XUTA0ZTdXbWNpZXpCalQyTUluRmhnRGl0UUFwSXFTNy1QbzZFTU9WempjWTg3d1VLaWpWYWhDQ25CVnpKZEMweV9FQ3hPcEF6YzFrQ2J2dXo5eXY1eTM4TU9wejBoSk1WenlHTHJIWkFqV2JMQTJ4YXlLWXVEZUdWdWtUQnlydnVZNGFvWFhwcHNXRjJ2aXB4X2ktRU5KZTdJYWRDYmlSTVhyc1FMa2JtT0oxZEJBS2xmZw?oc=5",
       "date": "2026-12-04",
-      "source": "Google News"
-    },
-    {
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "date": "2026-12-04",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Công cụ hỗ trợ thanh khoản của Ngân hàng Nhà nước: Nhóm cổ phiếu nào hưởng lợi? - Tin nhanh chứng khoán",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOW9seVdNU3NSUmlzOW1ldm5CdzRIZFlVeFdRYjNRTWpTWFpsZGJCVXVuSjMzWXI2akVNTUxEZGVMb25Mblg3cWtSUWh4R2hUN1Bwc1hmTUVWVzJQODlJeThWQmk1clllSkl6WUt3M216RU9KV2ltbjJLSExvNk85VGVIdHlLeldVd0trdXlZQlNudWRja0Qtd01zSTJ0Ym5FUUdVQXRlcHZrcDZoWDd5M0ZreklFMl8zN2FKdnBoaVFnRDlha0HSAcIBQVVfeXFMUEVLRlhZX29weF9JT2ZXeXNhOS1NbWt4WUF0a09DV3Fjek05akVyUVhYR2UwcU9CU3BETGpmV1hpQS13M1FrQlJ3SmpQU2NsSVNUWHJ1b0d5WXM1LXhEMldNZVg3VmxFNUwwWkU3blZ6OTZtYm5RZks5UnlRM2h5aURxNHR0aVg2cjZZQWJLa2pEeGVDRHE2b3RiSjduQ3pkVkFHeE1pU3pCUy1pcUt5aW5ub3kwdFJLQVZWRjNBREQ4eGc?oc=5",
-      "date": "2026-12-04",
-      "source": "Google News"
-    },
-    {
-      "title": "Tỷ giá USD bất ngờ tăng vọt, chuyện gì đang xảy ra? - CafeF",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVHdPQVBZQktIOXNQS2xNT2l1dWZYZlJVdmVHUnZqT3JDTV92UnFmVURibmhsdnBTbmVXZjVkdmxxMlBkdmdPYUhyM1V4LVFvSTAwVlpSWG5zX1ZwVkNyaTJic0FZOGlUUlJuUWdBdTJjQ0lJWHJmdU1rc2F0MTF4VHNCMW1IamtpWU1JRHZ0ekg0THc?oc=5",
-      "date": "2026-12-03",
-      "source": "Google News"
-    },
-    {
-      "title": "Ngân hàng Nhà nước tiếp tục bơm ròng, giảm áp lực lãi suất dịp cuối năm - Tin nhanh chứng khoán",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGExMGpLbFRUNGQ3enF6b05FVWdUNGNUYTFnVTh1dG5OVWtyb3pVck9ZTDB1Yjd1ZXBlYTBfa09HWDFPUC11WktUQVFJTkhET09ER2JhVlV3emtDdC1BMVZiNml4Y0Jycm9IckxWR2FiYThVNHZJRC00NG9QWHNtdHdhQmdxNUIyektwS3pRTU1xNnd4QWdmRGg3TXh1NmRfTWxzdjNFTDRZb3RkTUdwY2JfSDBtdUJsZ3dNRtIBuAFBVV95cUxNX1dHREhUMHB1ellpb01rME9EeFVKMmhwSnRsdGotLVJRLXhyX2FiNVNXbndJOVRKOEZyaXNSZ0txWldTUDczMlY3MlZBUU1nLWRfSFpJTmRjamRBMlhYenAzOU4wYmxta3NIRmdwQTVlR2hiZk9pTmhsd0ROUkNJaC1YR0hieGZCSlM2ZXVuNkdESk1UWTJPZXhwRlBFa1RrNGNNOC1fNHNrRWE3R3FrTnN2Nkp6QUhV?oc=5",
-      "date": "2026-12-02",
       "source": "Google News"
     }
   ],
