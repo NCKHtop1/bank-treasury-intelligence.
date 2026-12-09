@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-08T21:44:18.987Z",
+    "checkedAt": "2026-12-09T09:36:38.302Z",
     "tenors": [
       "ON",
       "1W",
@@ -2863,6 +2863,24 @@
   ],
   "news": [
     {
+      "title": "Lãi suất, tỷ giá cuối năm qua góc nhìn của các ngân hàng - CafeF",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdEV5ODZPNFh0S29qV25tTHI2T0x0M2FTTml3Q0NXdFJ1UGVYLWtDRVNfazktWUlYZm9aUndnbVZRWWxfZTFwYUtiVGVCRDlhX1o2eXBHYVgtTGdFRm1WWjBTcWtoNzIwX1NZVm1lOTRyTDZJZGQ5d1F6UnE0N0h1Tk1RMlNWMzJBemJiOW5aSUh1ODBJS2FHSWMyTQ?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News"
+    },
+    {
+      "title": "Lãi suất ngân hàng trước áp lực vốn lớn, Chính phủ yêu cầu NHNN lên kịch bản năm 2027 - MoneyF",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3BLQUZCb3RmdlNmdVVHelJjTkh5MzBROUtoSzZvbHBDc1h6Q2VpNWxRRnNic0F2OWd4QzZfeGFuMXRQWFdzTUQzXzV2a0FuVFNmekc0bWhOZWNXczhDclFTYmc0Q2NSeWYzenNFeXhwdTBWc0lNQmF6NU1zUFR3ZHpn?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News"
+    },
+    {
+      "title": "NHNN linh hoạt bơm hút tiền, giữ nhịp thanh khoản - Tạp chí Thương trường",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMG1BRjNTZi1fOTVPUmJFNkI5dmxDNHNHbVU2XzJoaFFlMUtldWtHd2VJcjJiQ3ZrZjhPel92SERwREFLT1N4cUNKZVdGWGJ4dWo4YnFtU3QtdHAwajFGbV9XU0Y0UlVBTDdHNTk0b0gxNHZobmxXaGNxOXZvY0l4UVVoeGtkNDhGa0x4QUViRmlqQUo3MDhwMg?oc=5",
+      "date": "2026-12-09",
+      "source": "Google News"
+    },
+    {
       "title": "Thị trường chờ phép thử lãi suất sau Tết - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03VjNzTWFSc0tTeWtISGxRYm9UaW00Zmo1Mmlyak5nLTBDVE12QjFUMmxaUWN5Z05TSTlpUWtDbkZpV0V4SmNWanNidlQ4NUtxTkE4dDFybEcwX1dEeDN2M05ZTXUzYTlyNURBOUY3cDBWODZCOGtIR0ZCZkFLQQ?oc=5",
       "date": "2026-12-08",
@@ -2962,24 +2980,6 @@
       "title": "Lạm phát hạ nhiệt, điều hành chính tiền tệ vẫn còn nhiều biến số - CafeF",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHROSm1mWEZSVlRFVFF0OW5zV0pMbHNqQkRRR1dSMGtHVTJIWFpnQkcwd2VjUHhkRWJhWm54cEZDRHhNb2R5OWNBM3dpUC0yeWxiMkdkNXZrTWRlUWZOUmhKT2lIMGxCMzMxdmNtUmtSUkNONnZ4V09kLWU4RU1GVGJQNFlwR0I2Smp3Q1JtdTYwcGlyT3VOd2p5UGxyVndnR3hybGJn?oc=5",
       "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "Trước kỳ họp tháng 12 của Fed, NHNN tiếp tục hoán đổi ngoại tệ kỳ hạn 6 tháng thêm 2 tỷ USD - Vietstock",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOGl4Rk02aTgtaVRETTE4RDNuVmZva29ab0o5dm93WExINFNDdnEwQlMtdXpDelhLbU1kTmtlRUJOV0x4MjhKeGxvZzRhQnVFMmpYRFYzcFpzUFZsTzVubURYYXJzYzhZZFROZXpLcS1SMlJEOE9BS0tIblN2dkREV0tlRGR4WkVleERvSHozQmJFeG9NTEhiYjRJaXJ5alNvNXZjcTFHN0N4MlN3Um5JUVMtdTJjbVMwQjVLS0J1Z2hzcmRsemJ4MEU4bjlBdmhl?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "Lãi suất cho vay khó giảm sâu, áp lực vốn cuối năm gia tăng - Tạp chí Thương trường",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbmo0eVFxdUF6alVNWTU0a3NHZ001UHd1bVNFUjlQSWZ0UG5pNl9IdE5neW5yTE9jRFpkdF9RQ05CeTdIX0FYRWVwUmh6czVJZmFYUXVMZFBLTlhpRGVfWkw4NlFwV0xCam1MT0xSLVFNZTVLVzRLY1QtZjVrbmotaWg2cDM5SjBGY0YySml4akp5RUpsY1Y2VERKanJWU3V3ZWRJTWdn?oc=5",
-      "date": "2026-12-06",
-      "source": "Google News"
-    },
-    {
-      "title": "Vốn liên tục được bơm, lãi suất ngân hàng ra sao? - Tạp chí Diễn đàn Doanh nghiệp",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYS1ZWDhtOWNzU2dpX05CUzhRcTFmZ3MxX3pmcl96MHRoS3dDZHBpck95akYza01JNGs4a2J3bnd3Z1BlUkhJQjJkc1RKVm1rcE44SmxPVTdyM3pXSkg3VGM4ZGQ3aXl4MUFWZTE3VkFkZnNjdkxpU3M3VnVzUmEwaW03OGtrMHJfLWQtMG9kQUZ2M1JhZlE?oc=5",
-      "date": "2026-12-05",
       "source": "Google News"
     }
   ],
