@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-10T00:35:12.107Z",
+    "checkedAt": "2026-12-10T15:02:00.830Z",
     "tenors": [
       "ON",
       "1W",
@@ -2870,7 +2870,7 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "value": 3.91,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
@@ -2932,6 +2932,48 @@
     }
   ],
   "news": [
+    {
+      "title": "Bài toán cân đối dòng tiền cuối năm - Tin nhanh chứng khoán",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcnlzYzdhVlJ4TnlTb1hpTjdXVHBmR0s3YW9SMkNpNVZWaTZVenhneWRmeXctMm5YWVJidzJ0d2VjMmZWUUV4X0V0RXZGSlRhaFJMa0MyZkJpZ3NpMlhSSEo2MEU0Q3hpa3BJZk5NYzk5dHladXF0cEVkX0FJalFLcTEzemJaeGZVVWhrdnFB0gGKAUFVX3lxTE92TF9BNUFBcVE2LVRuWm9Qdmk1TWJZaDZVS2N3c3ItY2pXV1FUNi1OMm9YYkNPV3NqM29PQUhPb3AtUVhpako5MzBKZVVjWV91cU5iZnRKY284dHl0SVVVNEw0cHlTNjFMRVBqMGRGbldDRTlDdl9xZUpuYXhyUXd5ajJFOURRZlBkUQ?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News"
+    },
+    {
+      "title": "Lãi suất liên ngân hàng qua đêm duy trì 4% sau phiên NHNN hút ròng - MoneyF",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTnByci1fMnY0aks4S0xjRHpfWFQ2U1cwX2p1YkFxWXc5NHZlYmJMRW9vV0hGTkpYZnNUT2RkdURCZm56RkZ4cFFkMkJTNHhMLTlUMXF4VFBaQnlJQ3VCeGNidldkZWltS1RMQzFBYkNnTmpoQlV1cGVFUEx5WG5ZYzRQTQ?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News"
+    },
+    {
+      "title": "Phiên 10/12: Ngân hàng Nhà nước bơm ròng 3.171 tỷ đồng, lãi suất qua đêm neo mức 4% - Người Quan Sát",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGFucmwwM0tEMWxOa3E3dzVyaUZ0ZDVZWnlsSjFxZG1EZzhwLTVIU19WS254VFk1V0hNZFIxQXFNVlZwMzB1aG1NTnpVOHdrNlh5Si0tckZEQS11dnpUd0VjVlZzMVd5cVJzNS16YTh3ODBmNk5QTEE5UlpLa3VCeEdBUzBCWXEzYXZIcWJrYjQxaC1xWXRBMFo3Mm43TFZPeFpwZDdTc0IteHJMSnZLV05jMllwd0E?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News"
+    },
+    {
+      "title": "NHNN hút ròng gần 1.800 tỷ đồng, lãi suất vay một tháng vẫn ở mức 7,2% - Tạp chí Kinh tế chứng khoán Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFN6WVVfMGRzQkVlc3A0bUFrMFo0R3F6VGhuVmFMNy1kcEVBaUJxQWt4OTZRdFk2dHYxV0V1WVJtdzFhVGVZajRrR0t6MU1iQVR1eE9BT01iYzVEdENJQWxadFJnd0Y2MVBoQ1FCelV4V2FucWx5NWIxNHhsYV9Nd3JYX2J6OFpZLUpYQmF1bGE0MnU3bWlPaFpR?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News"
+    },
+    {
+      "title": "Tín dụng tăng tốc, áp lực nguồn vốn đè nặng lên ngân hàng - Tạp chí Thương trường",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSWU4S0U2dFp4WndoQTZuNS1hUWY4U3hOSW9lTU9aUF9Ka0tJa2Y5MjYwY1ZSV2FKMVVvYVJBXzlnZ3F6X0RRcUFzamY0RFg5WnNUb2tvRHd2WjdIaTh0dXYzaXcxbmlQSTBsWGVvZE9WeG84MGdmMGpqMjNvTGhHYm9qSFp4VkVaU1JqN3hRM0NLS0REeWxqdlBBT1Y3Rm4tYkU4?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News"
+    },
+    {
+      "title": "Fed tăng lãi suất, Việt Nam có phải tăng theo? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tQ1FEVjI5VlVHZkpFSWNGcGFHSEJSREZ4WWp3S0RlbjJpZnVETnNDcl8ya1dnOE9jb1puUUVnOXJvMV9fSlFxVEQ1ejJpRElhNGMwLUNYVzBONmdrMXJENGJSdXhFWG9wZDNHNjNxRGNvYWt0NHc?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News"
+    },
+    {
+      "title": "Phiên 9/12: Ngân hàng Nhà nước hút ròng 1.798 tỷ đồng, lãi suất qua đêm neo mức 4% - Người Quan Sát",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHcxMjk4OHI5SElZSUZkb1hpSXhsZ2d1Y3FaVTFhZTk3NWdjenJtY3N2NzduLWUxWTd4SzZnZEVpSUMwenh3N2JMS0hfZjhFeGIwR1NjWUNpb0Q1WGR1ZDlwb0E4bkMySzFNZTZFUEhweWRvLUlLb29Od3p3SzVsMzRjMkN6WExTb1ZKSGxjN0J1d19DTjNiYXg5VnV2TzZacGlScUQ3MjJob2ctUlhRQlRmYm1Qdw?oc=5",
+      "date": "2026-12-10",
+      "source": "Google News"
+    },
     {
       "title": "Lãi suất, tỷ giá cuối năm qua góc nhìn của các ngân hàng - CafeF",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdEV5ODZPNFh0S29qV25tTHI2T0x0M2FTTml3Q0NXdFJ1UGVYLWtDRVNfazktWUlYZm9aUndnbVZRWWxfZTFwYUtiVGVCRDlhX1o2eXBHYVgtTGdFRm1WWjBTcWtoNzIwX1NZVm1lOTRyTDZJZGQ5d1F6UnE0N0h1Tk1RMlNWMzJBemJiOW5aSUh1ODBJS2FHSWMyTQ?oc=5",
@@ -3007,48 +3049,6 @@
     {
       "title": "Tuần 30/11-04/12: NHNN trở lại rút ròng hơn 11,200 tỷ - Vietstock",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0tCVGxFMENyZzRRdHFIQXFSMVQ0ZHVIeWtmTnl3NFFvdlEtZkJ6NWVCTy1ydHk1LVRrSGg5Zk9uODMta0hLaW5DVFpjZlBXZk1FbWpSWGpfYjBLSmUycTdReE9Qbzh5cGt4bkx0RUg3cnZPQl9NbWFLY1BxdzFFakM5WkhDUzZubGtqakNPU2xkcm5iTjZ4Ujhn?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "SBV tiếp tục FX Swap: Bao giờ ngân hàng mua được USD giao ngay? - MoneyF",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU3Jfb2xnNlNZVnRDQjhwWTNyeW4yMV9PT0RUYzA1RDFSbW5xREI1dnQ4ZlNLay0xWGlBdWRYekhZeHBVSW1aMHVOSld0S1RlTXl3bWpYSUJweFFKZU5aVlFOakItNFVfTS1wNW5IWGJfa2tRemhyVmlpdjFjNW1rWXltcw?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "Trước kỳ họp tháng 12 của Fed, NHNN tiếp tục hoán đổi ngoại tệ kỳ hạn 6 tháng thêm 2 tỷ USD Theo Vietstock - Investing.com Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRWRRNHVvUk9SeHZnWHRsQXJocmpLT3Q4ME54UjNWMk1jVDVJVEV4YUVkNDBUak1CeFFyWnp3WmttM3NqdjZqWVRybGtrb2VnR1Q1cFRNOUZVd3Q3SEpGeE5pYmpUYWpndXNCbXFlUzkzQjkzRnZsYlZydTgzNkZjNzJwY3BNOG9PS1JiR2tQU09PVFFGbVFxUzFfTktrM25HZUZ2c0RTZkxzakdyN1A5SkdlTEhYWjdjRjBvUU1Fc0JielBTUlRPQjdTa3Via19rRU5jV3EzSHc?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "Tuần 30/11-4/12: Ngân hàng Nhà nước quay đầu hút ròng hơn 11.200 tỷ đồng, lãi suất qua đêm neo mức 4,5% - Người Quan Sát",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNnk2ajhJUDc0RGQzSnUzR1Rpdmxrb2dIRTJVemdXZS1yaE9KNThCTXFtY3NvUzNFRU1RSlhIaXptX2lRaUV6U0E5Yng2amczNXM2ZDFBZTFmcVpja0V3N1ktX2NZVWJ0c0hYYjBCdkJzUlBjV1ExQ3lVVVBFdV9rUDNmSy14aU9mNG05V2hpbm9fYloxbWFHeklXa3VEd1V5NlczblZIZDZkb1h2MkJwMklqV1BrV3oxLXBmUkgzUUVKQXhRakdoRlNzMHZOME1TU2c?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "Loạt ngân hàng hút nguồn vốn rẻ nhờ cộng hưởng vay quốc tế và cơ chế hoán đổi ngoại tệ - Baodautu.vn",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR1R5WWp5b1BRY0FYQWN0bm9UeGd4alZ1Ym1ERm5rN3o0NDdkclJKTkxFT29BcEd3STdhY01vX2VLNFlaRFpLUW9admJHTmlsbVgwOFNHZV9uQkkxNG8yT3d1YWg3TzZ0bWozVDhpTVlBM0dFRUpSakNUYmo0c2tPYmtYekFWVGUwb3JaNm1YWktLVGV2ZDJCLUJiellFcnFEeF95aXUwN0pCbktSU2lJRW9xMU5IdXA0ZHMw?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "Lãi suất tiết kiệm khó giảm sâu - Thời Báo Ngân Hàng",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqTmY5OHFYOTRjQVdORTlydDQxQWZnd19Hd1B6cm5QMWlVMks4dWtnRmVTTS10UFE0NUF6MHlPWHV3WG1EbmxXRnBRS0dMdHVPSE9LQkpCckVnWllKQ1lXS1ZSZEM2RDduV2FmVzNTbDhDTm5lUXB2SUNB?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "Lãi suất qua đêm giảm, NHNN hút ròng 11.200 tỷ đồng trong tuần đầu tháng 12 - Nhịp sống kinh doanh",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLXl5eUVGbkdVcFA3b09xZnhZUFVZc2w3MXdFTE9fRWVob0ZnQ2dWOFRINDFTTTU1STNlYTJTWnY5ZG10RzIyZGRqdnJnazFkWXUyZHhOMDdBaWdLel9pU0ZydjJnbVRxWmpUUkdvc01pSzBJeG42ZEx5eEktYm11LTF2SmliRktMeFBhcWpJZzhfU3dOUUNNV2xwcF9fYmVDb1RRY0JOVEdtdzQ3R3V6RVFhQzQ?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "Phiên 7/12: NHNN hút ròng 22.229 tỷ đồng, lãi suất qua đêm neo 4,5% - Người Quan Sát",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjdUUlkwR1VqelU4cXR3azVFU1hHRHJ2VlJhS2Q3RTM2VThnZ0JTU1BvU214UzdiczlYYVlaN0dBN0V0N1hSU3haRUttNy00OE9RQTlQZ2JPTDliVmRUQW1FbWlMMkZKNE9Jd2dpMGxiLWpNdnlVaGcxOTNtT2pvT2tSRnN1N012M0pyamFBQ3ppaGJsZmJIM3hNdXN4a01kTnc?oc=5",
       "date": "2026-12-07",
       "source": "Google News"
     }
