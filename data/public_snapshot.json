@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-09T09:36:38.302Z",
+    "checkedAt": "2026-12-10T00:35:12.107Z",
     "tenors": [
       "ON",
       "1W",
@@ -2750,6 +2750,76 @@
       "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
       "quality": "public_observed",
       "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-08",
+      "tenor": "ON",
+      "rate_pct": 4.08,
+      "published_on": "2026-12-08",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-08",
+      "tenor": "1W",
+      "rate_pct": 4.32,
+      "published_on": "2026-12-08",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-08",
+      "tenor": "2W",
+      "rate_pct": 4.62,
+      "published_on": "2026-12-08",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-08",
+      "tenor": "1M",
+      "rate_pct": 7.36,
+      "published_on": "2026-12-08",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-08",
+      "tenor": "3M",
+      "rate_pct": 7.85,
+      "published_on": "2026-12-08",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-08",
+      "tenor": "6M",
+      "rate_pct": 8.4,
+      "published_on": "2026-12-08",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-08",
+      "tenor": "9M",
+      "rate_pct": 7.95,
+      "published_on": "2026-12-08",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
     }
   ],
   "marketQuotes": [
@@ -2800,14 +2870,14 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "value": 3.91,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "value": 5.01,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
@@ -2879,6 +2949,18 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMG1BRjNTZi1fOTVPUmJFNkI5dmxDNHNHbVU2XzJoaFFlMUtldWtHd2VJcjJiQ3ZrZjhPel92SERwREFLT1N4cUNKZVdGWGJ4dWo4YnFtU3QtdHAwajFGbV9XU0Y0UlVBTDdHNTk0b0gxNHZobmxXaGNxOXZvY0l4UVVoeGtkNDhGa0x4QUViRmlqQUo3MDhwMg?oc=5",
       "date": "2026-12-09",
       "source": "Google News"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "date": "2026-12-09",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "date": "2026-12-09",
+      "source": "Federal Reserve"
     },
     {
       "title": "Thị trường chờ phép thử lãi suất sau Tết - Baodautu.vn",
@@ -2967,18 +3049,6 @@
     {
       "title": "Phiên 7/12: NHNN hút ròng 22.229 tỷ đồng, lãi suất qua đêm neo 4,5% - Người Quan Sát",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjdUUlkwR1VqelU4cXR3azVFU1hHRHJ2VlJhS2Q3RTM2VThnZ0JTU1BvU214UzdiczlYYVlaN0dBN0V0N1hSU3haRUttNy00OE9RQTlQZ2JPTDliVmRUQW1FbWlMMkZKNE9Jd2dpMGxiLWpNdnlVaGcxOTNtT2pvT2tSRnN1N012M0pyamFBQ3ppaGJsZmJIM3hNdXN4a01kTnc?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "Trước kỳ họp tháng 12 của Fed, NHNN tiếp tục hoán đổi ngoại tệ kỳ hạn 6 tháng thêm 2 tỷ USD - Fili.vn",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjVhSVczVXdQSnU3NDhtQmNXYlkyeFIza09iLXZCWGwwTkVQbVlENVQ0WXhPbXFyN1RKUjM0bUJDcmtkOWhwaXJfRUdaTFgwNzlvaU5rc3U0Z1JkQTdWQVhEMHBmM0MzOUViNzJyUGJoVzIxSm15VlRGWk5jeW41UUZmWEVOeWxaQmJQT29pVzY1SVZReFpJUWVsT1g3RExuUk9aSkIzWERJcFRCZDVQZEhTU2lPMUM1SWdFZGpsQUh1UkZ5Vl9CRFhR?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "Lạm phát hạ nhiệt, điều hành chính tiền tệ vẫn còn nhiều biến số - CafeF",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHROSm1mWEZSVlRFVFF0OW5zV0pMbHNqQkRRR1dSMGtHVTJIWFpnQkcwd2VjUHhkRWJhWm54cEZDRHhNb2R5OWNBM3dpUC0yeWxiMkdkNXZrTWRlUWZOUmhKT2lIMGxCMzMxdmNtUmtSUkNONnZ4V09kLWU4RU1GVGJQNFlwR0I2Smp3Q1JtdTYwcGlyT3VOd2p5UGxyVndnR3hybGJn?oc=5",
       "date": "2026-12-07",
       "source": "Google News"
     }
