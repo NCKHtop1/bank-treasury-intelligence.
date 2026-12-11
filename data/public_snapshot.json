@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-10T15:02:00.830Z",
+    "checkedAt": "2026-12-11T13:39:04.164Z",
     "tenors": [
       "ON",
       "1W",
@@ -2870,15 +2870,15 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-09",
-      "value": 3.91,
+      "date": "2026-12-10",
+      "value": 4.15,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-08",
-      "value": 5.01,
+      "date": "2026-12-09",
+      "value": 4.92,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -2975,6 +2975,12 @@
       "source": "Google News"
     },
     {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "date": "2026-12-10",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "Lãi suất, tỷ giá cuối năm qua góc nhìn của các ngân hàng - CafeF",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdEV5ODZPNFh0S29qV25tTHI2T0x0M2FTTml3Q0NXdFJ1UGVYLWtDRVNfazktWUlYZm9aUndnbVZRWWxfZTFwYUtiVGVCRDlhX1o2eXBHYVgtTGdFRm1WWjBTcWtoNzIwX1NZVm1lOTRyTDZJZGQ5d1F6UnE0N0h1Tk1RMlNWMzJBemJiOW5aSUh1ODBJS2FHSWMyTQ?oc=5",
       "date": "2026-12-09",
@@ -3043,12 +3049,6 @@
     {
       "title": "Tuần 30/11-4/12: Ngân hàng Nhà nước quay đầu hút ròng 11.200 tỷ đồng, lãi suất qua đêm neo mức 4,5% - Người Quan Sát",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdS1YN01aX1FvM1ppLVRvYUJUdkNfS0o4My1FYV9uY0VobENqOTlpdHBfbWd1VDA1bHh1RF9vTzRSUGFPZVQ2TDl5aE5qYllMQWQ0RDFlWFVhVWR6bFJheHJkVGdrVExxYmxESUZBY2kwbHB6VXRrLTJ1T3VIZ0pzc29penBxaDVwbzh6N3V1LW5VdFMyNS1oMlgxT3NOY085djhtbzNDWFpJekxRYzloeGZEdFhJOEZKZ3ZzN3VwWmdrb1VJempmVk5BbXo?oc=5",
-      "date": "2026-12-07",
-      "source": "Google News"
-    },
-    {
-      "title": "Tuần 30/11-04/12: NHNN trở lại rút ròng hơn 11,200 tỷ - Vietstock",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0tCVGxFMENyZzRRdHFIQXFSMVQ0ZHVIeWtmTnl3NFFvdlEtZkJ6NWVCTy1ydHk1LVRrSGg5Zk9uODMta0hLaW5DVFpjZlBXZk1FbWpSWGpfYjBLSmUycTdReE9Qbzh5cGt4bkx0RUg3cnZPQl9NbWFLY1BxdzFFakM5WkhDUzZubGtqakNPU2xkcm5iTjZ4Ujhn?oc=5",
       "date": "2026-12-07",
       "source": "Google News"
     }
