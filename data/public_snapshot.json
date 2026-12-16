@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-15T18:16:55.194Z",
+    "checkedAt": "2026-12-16T10:58:10.892Z",
     "tenors": [
       "ON",
       "1W",
@@ -3157,8 +3157,8 @@
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-11",
-      "value": 4.88,
+      "date": "2026-12-14",
+      "value": 4.86,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -3212,6 +3212,24 @@
     }
   ],
   "news": [
+    {
+      "title": "Nóng: Ngân hàng Nhà nước hoán đổi thêm 1 tỷ USD phiên 16/12, mở rộng đối tượng tham gia - CafeF",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkxCYVZ4OGhGOC1KLUZhS0o1TWVSRU4tZ0t4bG1WV042N1BiN1lBRTlSRTAxSnJtNmxSeEVuUVdYLVFLV1lfcnhqbGR6RGZnSlhRdUNBbzhhbU1kelJEc21VRWJXY2FpZmNqWlpadE1rY1Q4QlU0NWF4TC1DRUNmR1Vkb05sa3M5ZGxfQkQ5ejVZQkI2bGE0M280bEV0aXFKVWVpWDV2Smh4RG1adG5nQ2N3c3Qwejl5dmVvc0JxbS1ESTg?oc=5",
+      "date": "2026-12-16",
+      "source": "Google News"
+    },
+    {
+      "title": "NHNN tiếp tục hoán đổi tối đa 1 tỷ USD, dự kiến bơm thêm gần 24.500 tỷ đồng qua Tết Nguyên đán - VietnamBiz",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOXzNKTzlmbVQ3ektTTXRYdzdFSk1Gd1pTUmZpTXBBM0FMSFBhSlkxUDFjcEotVzZXd2lXSUVOekpRUkxKVmlQQWlBWlBBQ1AxZ3pZM2dXUDJpN1V6azctbGt0MG1Fa3E3TzVBUDNZdlJSSzJfcnJ2bmQwY0c4ZHU1b1BnQ3UyTlpRNWk4RkVyQ29lZEhjaDl5blhiUTFNT3I2OER3RHlNUnpyMVNkVE0xYmdtUEZJMXlsNEE5WVRTLUlWci1OaFhwN3JPOHpLaGJIU1E?oc=5",
+      "date": "2026-12-16",
+      "source": "Google News"
+    },
+    {
+      "title": "NHNN tung thêm gần 24.500 tỷ đồng, kéo dài thanh khoản qua Tết Nguyên đán 2027 - MoneyF",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUDZVaV9SRm1vbllyRmJPLW8wT2tvV0RZUDdaNHVNNDJuVldNQ2xwaWQ2eGJrcEJvWXJ0MXJaWkFTalJ6bE0tNTV2eXRlTndFVzVYVldzVDdzcmswZHpmTV9Fd2ZKSnZIdl90XzhqX3RrVVJ5dVdpZ2VVWS0tQmdoRkhOdw?oc=5",
+      "date": "2026-12-16",
+      "source": "Google News"
+    },
     {
       "title": "Thanh khoản ngân hàng cải thiện sau hoán đổi ngoại tệ, lãi suất liên ngân hàng vẫn neo cao - Tạp chí Thương trường",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUUhySjNwdnhLaThQQWdDTEwyRnRpVG9NXzEtekozTEdpYnBuYnpXT2QyRXBpVTNBemhHQWVjZlJCUEI1SXZKM1VtaGd0bVJVajZleFR0SkkxamdzbTJaQ3Nsc3RXWVZaY182NUFWNloxdkROLUdyaXFRNTRTdHMzN2M1emZXYmFoXzE5VVBibmJxZkdFYVdERElRbmh2RzkwZkdPaE9oX3EwOEkxSy1Yd18yUnMxWWNFbDd2Qll3dzRNWF8zdkRoVndZdjVBZlE?oc=5",
@@ -3313,24 +3331,6 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSWU4S0U2dFp4WndoQTZuNS1hUWY4U3hOSW9lTU9aUF9Ka0tJa2Y5MjYwY1ZSV2FKMVVvYVJBXzlnZ3F6X0RRcUFzamY0RFg5WnNUb2tvRHd2WjdIaTh0dXYzaXcxbmlQSTBsWGVvZE9WeG84MGdmMGpqMjNvTGhHYm9qSFp4VkVaU1JqN3hRM0NLS0REeWxqdlBBT1Y3Rm4tYkU4?oc=5",
       "date": "2026-12-10",
       "source": "Google News"
-    },
-    {
-      "title": "Fed tăng lãi suất, Việt Nam có phải tăng theo? - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tQ1FEVjI5VlVHZkpFSWNGcGFHSEJSREZ4WWp3S0RlbjJpZnVETnNDcl8ya1dnOE9jb1puUUVnOXJvMV9fSlFxVEQ1ejJpRElhNGMwLUNYVzBONmdrMXJENGJSdXhFWG9wZDNHNjNxRGNvYWt0NHc?oc=5",
-      "date": "2026-12-10",
-      "source": "Google News"
-    },
-    {
-      "title": "Phiên 9/12: Ngân hàng Nhà nước hút ròng 1.798 tỷ đồng, lãi suất qua đêm neo mức 4% - Người Quan Sát",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHcxMjk4OHI5SElZSUZkb1hpSXhsZ2d1Y3FaVTFhZTk3NWdjenJtY3N2NzduLWUxWTd4SzZnZEVpSUMwenh3N2JMS0hfZjhFeGIwR1NjWUNpb0Q1WGR1ZDlwb0E4bkMySzFNZTZFUEhweWRvLUlLb29Od3p3SzVsMzRjMkN6WExTb1ZKSGxjN0J1d19DTjNiYXg5VnV2TzZacGlScUQ3MjJob2ctUlhRQlRmYm1Qdw?oc=5",
-      "date": "2026-12-10",
-      "source": "Google News"
-    },
-    {
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "date": "2026-12-10",
-      "source": "Federal Reserve"
     }
   ],
   "fxHistory": [
