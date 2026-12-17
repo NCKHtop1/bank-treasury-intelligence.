@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-17T04:38:41.309Z",
+    "checkedAt": "2026-12-17T17:38:36.818Z",
     "tenors": [
       "ON",
       "1W",
@@ -3170,6 +3170,76 @@
       "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
       "quality": "public_observed",
       "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-16",
+      "tenor": "ON",
+      "rate_pct": 3.43,
+      "published_on": "2026-12-16",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-16",
+      "tenor": "1W",
+      "rate_pct": 4.16,
+      "published_on": "2026-12-16",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-16",
+      "tenor": "2W",
+      "rate_pct": 6.04,
+      "published_on": "2026-12-16",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-16",
+      "tenor": "1M",
+      "rate_pct": 7.62,
+      "published_on": "2026-12-16",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-16",
+      "tenor": "3M",
+      "rate_pct": 8.24,
+      "published_on": "2026-12-16",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-16",
+      "tenor": "6M",
+      "rate_pct": 8.62,
+      "published_on": "2026-12-16",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-16",
+      "tenor": "9M",
+      "rate_pct": 8.8,
+      "published_on": "2026-12-16",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
     }
   ],
   "marketQuotes": [
@@ -3220,8 +3290,8 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-15",
-      "value": 4.2,
+      "date": "2026-12-16",
+      "value": 4.18,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
@@ -3282,6 +3352,18 @@
     }
   ],
   "news": [
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "date": "2026-12-17",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "date": "2026-12-17",
+      "source": "Federal Reserve"
+    },
     {
       "title": "Nóng: Ngân hàng Nhà nước hoán đổi thêm 1 tỷ USD phiên 16/12, mở rộng đối tượng tham gia - CafeF",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkxCYVZ4OGhGOC1KLUZhS0o1TWVSRU4tZ0t4bG1WV042N1BiN1lBRTlSRTAxSnJtNmxSeEVuUVdYLVFLV1lfcnhqbGR6RGZnSlhRdUNBbzhhbU1kelJEc21VRWJXY2FpZmNqWlpadE1rY1Q4QlU0NWF4TC1DRUNmR1Vkb05sa3M5ZGxfQkQ5ejVZQkI2bGE0M280bEV0aXFKVWVpWDV2Smh4RG1adG5nQ2N3c3Qwejl5dmVvc0JxbS1ESTg?oc=5",
@@ -3387,18 +3469,6 @@
     {
       "title": "Phiên 10/12: Ngân hàng Nhà nước bơm ròng 3.171 tỷ đồng, lãi suất qua đêm neo mức 4% - Người Quan Sát",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGFucmwwM0tEMWxOa3E3dzVyaUZ0ZDVZWnlsSjFxZG1EZzhwLTVIU19WS254VFk1V0hNZFIxQXFNVlZwMzB1aG1NTnpVOHdrNlh5Si0tckZEQS11dnpUd0VjVlZzMVd5cVJzNS16YTh3ODBmNk5QTEE5UlpLa3VCeEdBUzBCWXEzYXZIcWJrYjQxaC1xWXRBMFo3Mm43TFZPeFpwZDdTc0IteHJMSnZLV05jMllwd0E?oc=5",
-      "date": "2026-12-10",
-      "source": "Google News"
-    },
-    {
-      "title": "NHNN hút ròng gần 1.800 tỷ đồng, lãi suất vay một tháng vẫn ở mức 7,2% - Tạp chí Kinh tế chứng khoán Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFN6WVVfMGRzQkVlc3A0bUFrMFo0R3F6VGhuVmFMNy1kcEVBaUJxQWt4OTZRdFk2dHYxV0V1WVJtdzFhVGVZajRrR0t6MU1iQVR1eE9BT01iYzVEdENJQWxadFJnd0Y2MVBoQ1FCelV4V2FucWx5NWIxNHhsYV9Nd3JYX2J6OFpZLUpYQmF1bGE0MnU3bWlPaFpR?oc=5",
-      "date": "2026-12-10",
-      "source": "Google News"
-    },
-    {
-      "title": "Tín dụng tăng tốc, áp lực nguồn vốn đè nặng lên ngân hàng - Tạp chí Thương trường",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSWU4S0U2dFp4WndoQTZuNS1hUWY4U3hOSW9lTU9aUF9Ka0tJa2Y5MjYwY1ZSV2FKMVVvYVJBXzlnZ3F6X0RRcUFzamY0RFg5WnNUb2tvRHd2WjdIaTh0dXYzaXcxbmlQSTBsWGVvZE9WeG84MGdmMGpqMjNvTGhHYm9qSFp4VkVaU1JqN3hRM0NLS0REeWxqdlBBT1Y3Rm4tYkU4?oc=5",
       "date": "2026-12-10",
       "source": "Google News"
     }
