@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-18T10:19:02.934Z",
+    "checkedAt": "2026-12-18T16:36:50.363Z",
     "tenors": [
       "ON",
       "1W",
@@ -3240,6 +3240,76 @@
       "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
       "quality": "public_observed",
       "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-17",
+      "tenor": "ON",
+      "rate_pct": 2.16,
+      "published_on": "2026-12-17",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-17",
+      "tenor": "1W",
+      "rate_pct": 3.05,
+      "published_on": "2026-12-17",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-17",
+      "tenor": "2W",
+      "rate_pct": 3.35,
+      "published_on": "2026-12-17",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-17",
+      "tenor": "1M",
+      "rate_pct": 7.46,
+      "published_on": "2026-12-17",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-17",
+      "tenor": "3M",
+      "rate_pct": 8.17,
+      "published_on": "2026-12-17",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-17",
+      "tenor": "6M",
+      "rate_pct": 8.71,
+      "published_on": "2026-12-17",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-17",
+      "tenor": "9M",
+      "rate_pct": 8.7,
+      "published_on": "2026-12-17",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
     }
   ],
   "marketQuotes": [
@@ -3290,8 +3360,8 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-16",
-      "value": 4.18,
+      "date": "2026-12-17",
+      "value": 4.17,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
@@ -3361,6 +3431,12 @@
     {
       "title": "Dự báo mới về lãi suất huy động năm 2027 - CafeF",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR3Y2aFhPc09NalZ1ZHZOUGtfc2FfaXh6dG5PcFladHZKSGFxTHpBNVZvLWU4TjRmU2RUQWRzLVJZYUhBV0d5RFB2NWJpRFMyNmVpQnpHYnREQ3Y1WnpGYy1OajJ1ckVITXhaanpxM3hNM1dhTE9kamt6WmM4WEpXNFh0VTZtd3c?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News"
+    },
+    {
+      "title": "4 ngân hàng được chuyên gia đánh giá hưởng lợi từ thay đổi chính sách thanh khoản - MoneyF",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSnZJenJmTWduX1ljU2doMlZOYmRJUlBLU0x5T2Y4ejN2QlBCQzJ5WG9XNHJWNHJzQ0dSa2xpMlZXa3BoZ0o3UzBGRloxUGxSQkdPRFRURUZ3eDUwYXZoMzlIRllTazgxY0VScm9vYlpSZ2ZMTFdWUml1czNpZGNxLTJn?oc=5",
       "date": "2026-12-18",
       "source": "Google News"
     },
@@ -3464,12 +3540,6 @@
       "title": "Tỷ giá USD/VND hạ nhiệt, thêm 3 ngân hàng giảm lãi suất huy động - CafeF",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHZIQnNQa2d0T1hHWk9JRzdWcXRjenl3WjVBOF9IbnVyc0psT1VDUldfc21TYkdTWW9vLXgya3JnVWViMkRncExvMU82QmhwTkNBZk5HellUTUNhaGNKZFc0OTlVVkxlQjVCQXl2TFYwdkEwRUFpLWVWMFJrTUYzcHNELU5EWkRUNDM4WEFXelV3d3BReTk3ZW55NmQ2SGc3bGhmenZn?oc=5",
       "date": "2026-12-13",
-      "source": "Google News"
-    },
-    {
-      "title": "World Bank nhận định gì về thanh khoản, chất lượng tài sản ngân hàng? - Tạp chí Diễn đàn Doanh nghiệp",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS3RJSjZKTVFXSzF4YWFoVHBsNDFCTG9iUnIwUzJ0NldxR2M4czVOUVN4OWNCQV9UMUZld2g5dzM0TEozSFNBaGNtQVNWNmdXdlg1Vl9XcUZ0OUZ1ZlB0TlJXWUpRdndic2ZLUTY3ZGVQUjV4RkJBRnExeUYyS2lKTHJSMmlwQ28wMk1lTWpHYnhBYmc1alUyVzRuLVYtbGJoYTd4amZ5bjEyaUhEVWdQVA?oc=5",
-      "date": "2026-12-12",
       "source": "Google News"
     }
   ],
