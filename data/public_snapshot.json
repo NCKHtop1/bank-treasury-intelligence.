@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-18T03:54:22.422Z",
+    "checkedAt": "2026-12-18T10:19:02.934Z",
     "tenors": [
       "ON",
       "1W",
@@ -3353,6 +3353,18 @@
   ],
   "news": [
     {
+      "title": "USD tăng, lãi suất liên ngân hàng giảm mạnh vào cao điểm tín dụng cuối năm - Tin nhanh chứng khoán",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORDQ1Y0dJcnE0aGMyYU1yS0hHanlLZG9Mb0xyZmV4X2IwUGIwTlZBS2tHTWdnR0lxczhTa1dnRllqLWhYWW14X1FRX0ZsdlVCUE9mUzB3WkhOYWpiVlJMWDg2SHU1TDB5cVRoTGdTcmlvTmFoLU1XZnFoQzk1Z0REUHBmczVUTHFVRElCd0VlNmZjQWlrV0tCTG0tc1pNbDRUdUp0RVJFRDVVcGFKNThlTDZrUTdYaUdlVVhYazdnaULSAbwBQVVfeXFMT0NmX1l4aVY3cWtpbGRaM3RzWnQxNDhtR1RGVnJ5RFpESnV6endIamF0T2JHRDZrbjIxeVNDck13el9RWkJDQXBzcG5KYU9RYmtRWW1meTN4NVRyRHRvZTRxMHRfOTg4RldYN3lVZnZYeUtnbmVRS1FJRXk1aXByUnNoMVpEUGRad0JwbFI2bFJTR0dFUll6RHA3VFhvbktES0Y1V255QnBCeDVXQTF3MTlRTll6YVV2LUtEM2c?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News"
+    },
+    {
+      "title": "Dự báo mới về lãi suất huy động năm 2027 - CafeF",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR3Y2aFhPc09NalZ1ZHZOUGtfc2FfaXh6dG5PcFladHZKSGFxTHpBNVZvLWU4TjRmU2RUQWRzLVJZYUhBV0d5RFB2NWJpRFMyNmVpQnpHYnREQ3Y1WnpGYy1OajJ1ckVITXhaanpxM3hNM1dhTE9kamt6WmM4WEpXNFh0VTZtd3c?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News"
+    },
+    {
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
       "date": "2026-12-17",
@@ -3443,6 +3455,12 @@
       "source": "Google News"
     },
     {
+      "title": "Tuần 07-11/12: NHNN tiếp tục rút ròng hơn 25,100 tỷ, lãi suất liên ngân hàng kỳ hạn dài tăng cao - 24HMoney",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS1VwUnVCaDFheHlYUHZyUlFfTXc2a3VEeXhfeHU5TVBuWlJPN3BpWUNGcmxscjNZYUhQbkNld2lpUUJZNGt6amNldmg4anh0QWdNbE1TUUtoYXhoWFFOUGpaYjBPd2pVYlpsc09mYUlxdVFDQktvSC1oQzJhd2l1WFZUYUEwbDhQWjVwODlvTXRwVDZwZERTWm5CRDFIeE9yWDA4RHFSWjRyRVFtLTV2NXA4QUY0ZmlQcjZ4a0ZrS1ZZVnBaVERKMzNDemR1UUplSzBKeE9USUxCOTFseFB5X2VWcWlTbkdVQkE?oc=5",
+      "date": "2026-12-14",
+      "source": "Google News"
+    },
+    {
       "title": "Tỷ giá USD/VND hạ nhiệt, thêm 3 ngân hàng giảm lãi suất huy động - CafeF",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHZIQnNQa2d0T1hHWk9JRzdWcXRjenl3WjVBOF9IbnVyc0psT1VDUldfc21TYkdTWW9vLXgya3JnVWViMkRncExvMU82QmhwTkNBZk5HellUTUNhaGNKZFc0OTlVVkxlQjVCQXl2TFYwdkEwRUFpLWVWMFJrTUYzcHNELU5EWkRUNDM4WEFXelV3d3BReTk3ZW55NmQ2SGc3bGhmenZn?oc=5",
       "date": "2026-12-13",
@@ -3452,24 +3470,6 @@
       "title": "World Bank nhận định gì về thanh khoản, chất lượng tài sản ngân hàng? - Tạp chí Diễn đàn Doanh nghiệp",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS3RJSjZKTVFXSzF4YWFoVHBsNDFCTG9iUnIwUzJ0NldxR2M4czVOUVN4OWNCQV9UMUZld2g5dzM0TEozSFNBaGNtQVNWNmdXdlg1Vl9XcUZ0OUZ1ZlB0TlJXWUpRdndic2ZLUTY3ZGVQUjV4RkJBRnExeUYyS2lKTHJSMmlwQ28wMk1lTWpHYnhBYmc1alUyVzRuLVYtbGJoYTd4amZ5bjEyaUhEVWdQVA?oc=5",
       "date": "2026-12-12",
-      "source": "Google News"
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "date": "2026-12-11",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Bài toán cân đối dòng tiền cuối năm - Tin nhanh chứng khoán",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcnlzYzdhVlJ4TnlTb1hpTjdXVHBmR0s3YW9SMkNpNVZWaTZVenhneWRmeXctMm5YWVJidzJ0d2VjMmZWUUV4X0V0RXZGSlRhaFJMa0MyZkJpZ3NpMlhSSEo2MEU0Q3hpa3BJZk5NYzk5dHladXF0cEVkX0FJalFLcTEzemJaeGZVVWhrdnFB0gGKAUFVX3lxTE92TF9BNUFBcVE2LVRuWm9Qdmk1TWJZaDZVS2N3c3ItY2pXV1FUNi1OMm9YYkNPV3NqM29PQUhPb3AtUVhpako5MzBKZVVjWV91cU5iZnRKY284dHl0SVVVNEw0cHlTNjFMRVBqMGRGbldDRTlDdl9xZUpuYXhyUXd5ajJFOURRZlBkUQ?oc=5",
-      "date": "2026-12-10",
-      "source": "Google News"
-    },
-    {
-      "title": "Lãi suất liên ngân hàng qua đêm duy trì 4% sau phiên NHNN hút ròng - MoneyF",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTnByci1fMnY0aks4S0xjRHpfWFQ2U1cwX2p1YkFxWXc5NHZlYmJMRW9vV0hGTkpYZnNUT2RkdURCZm56RkZ4cFFkMkJTNHhMLTlUMXF4VFBaQnlJQ3VCeGNidldkZWltS1RMQzFBYkNnTmpoQlV1cGVFUEx5WG5ZYzRQTQ?oc=5",
-      "date": "2026-12-10",
       "source": "Google News"
     }
   ],
