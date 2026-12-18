@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-17T17:38:36.818Z",
+    "checkedAt": "2026-12-18T03:54:22.422Z",
     "tenors": [
       "ON",
       "1W",
@@ -3297,8 +3297,8 @@
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-15",
-      "value": 4.84,
+      "date": "2026-12-16",
+      "value": 4.9,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -3361,6 +3361,12 @@
     {
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "date": "2026-12-17",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "date": "2026-12-17",
       "source": "Federal Reserve"
     },
@@ -3463,12 +3469,6 @@
     {
       "title": "Lãi suất liên ngân hàng qua đêm duy trì 4% sau phiên NHNN hút ròng - MoneyF",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTnByci1fMnY0aks4S0xjRHpfWFQ2U1cwX2p1YkFxWXc5NHZlYmJMRW9vV0hGTkpYZnNUT2RkdURCZm56RkZ4cFFkMkJTNHhMLTlUMXF4VFBaQnlJQ3VCeGNidldkZWltS1RMQzFBYkNnTmpoQlV1cGVFUEx5WG5ZYzRQTQ?oc=5",
-      "date": "2026-12-10",
-      "source": "Google News"
-    },
-    {
-      "title": "Phiên 10/12: Ngân hàng Nhà nước bơm ròng 3.171 tỷ đồng, lãi suất qua đêm neo mức 4% - Người Quan Sát",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGFucmwwM0tEMWxOa3E3dzVyaUZ0ZDVZWnlsSjFxZG1EZzhwLTVIU19WS254VFk1V0hNZFIxQXFNVlZwMzB1aG1NTnpVOHdrNlh5Si0tckZEQS11dnpUd0VjVlZzMVd5cVJzNS16YTh3ODBmNk5QTEE5UlpLa3VCeEdBUzBCWXEzYXZIcWJrYjQxaC1xWXRBMFo3Mm43TFZPeFpwZDdTc0IteHJMSnZLV05jMllwd0E?oc=5",
       "date": "2026-12-10",
       "source": "Google News"
     }
