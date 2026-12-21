@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-18T16:36:50.363Z",
+    "checkedAt": "2026-12-21T03:55:24.484Z",
     "tenors": [
       "ON",
       "1W",
@@ -3367,8 +3367,8 @@
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-16",
-      "value": 4.9,
+      "date": "2026-12-17",
+      "value": 4.99,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -3423,6 +3423,48 @@
   ],
   "news": [
     {
+      "title": "Lãi suất liên ngân hàng giảm mạnh, thêm nhiều ngân hàng hạ lãi suất huy động - CafeF",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMHQ1ZUdUMzNLTzAxLVNhRTZuM3EzWVVIa1V0dEs5Vng3QWFYVEdBcWJ2MWlkNE1QaVYzb2Q2a0xQLWFibFZqbEFWQllJQUZwanA4NmVyanFzWHgtNkdGMjZic0NJMjd2T1FTcG85TnE5QnI4WTVTY3U0Y3BFNEtZVGVhcUIxT2NXLTJuMks5eEFyUklpVGd5enRYTlJ3Y0ZJNlJzV1lVVmNtVElicWJPLXJ4RXF6QQ?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News"
+    },
+    {
+      "title": "Lãi suất liên ngân hàng phân hóa mạnh: Lãi vay qua đêm lao dốc, kỳ hạn 2 tuần tăng vọt - Baodautu.vn",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONThtLUFWTWY2SmxrdmtNdERwc2U1QU9WZTFVY2IzWHowTGZoVFE1N0x3Y01jUmsyb242QW5UazNUQV9TMy1LQ3hBV0ZLd2Z1RjI1Mm1jbGZaLVJzRDRSZTVoRkhsSDVldWNPc0dYOXktUmVkLUlUOXRaQmNlTFR2RHNkMElvVEhNcW5leWp2M0ZrWE9ianRqX2c4WVptZFlLeUpvaW0xeW9XU0V1a3dEY1JkOUJudUFV?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News"
+    },
+    {
+      "title": "Lãi suất liên ngân hàng giảm mạnh, ngân hàng tiếp tục hạ lãi suất huy động - thitruongtaichinhtiente.vn",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcHo1LXJWMnlScFdUX2MtejFzLVBHRjFzdENpS2ZFYkxTcVFLVjRKaDlFV2U4SWRSMUVaaGZpaE9fTU5xUlk2SXdzQmp1dnJkSnpiRXAxMk90V3ZWYmk2b2FZUVVWQU5rMW1GX09yTWJmOEJFZnl5MjZ2MU5mb0E2amo0d2UwUll1S1A4TFVhMUJYQ09zQTRvemVSMzFZd0MxTDcwOUdMVGs4NE0xSFFpeVJIUDhXaWxIQmVJ?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News"
+    },
+    {
+      "title": "Tuần 14-18/12: NHNN tiếp tục rút ròng gần 15,200 tỷ, lãi suất liên ngân hàng qua đêm giảm về 2% - Vietstock",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOUg1ME5teDkyaGQ2amRiLVo3TU1wcVI5QWs5U0xRT0haa0dCWlZFVGxIa2lqa0liTm10YktrY0dqUEc2QzlIX0lrWE5hbE9NUmswbWU4b0ozVnR2YnpNdEpNaDhnQkxQeXU2OTBzY3BlT2Y0Mzd3TmNrckpoc1prWmhlSnVTWUlZTXRWdGp3WjZsQmQwdFFTLVRZYnZSck02bjB6dFdDeV9xYWNoREhMWDZNR19nN2VGdDVyZVlsOGZtZ1l0cXBVaFJ5R0MwZVE4?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News"
+    },
+    {
+      "title": "NHNN hút ròng hàng chục nghìn tỷ đồng, áp lực lãi suất cuối năm ra sao? - Nhaquanly",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVUyejRVTVRfY0k5RFB6bHlvTG9aeTEyc0MxdFFzQkdMZVNZRkl5dll2akhsNFFfbTZpXzZLNUFLLVdsWERtZXY4YXhYRm8yMDBkR0FSRE9NSFlvZUhxS1gwQWl6UXZXc3UzTFB1NUVPa1NWclByQm5LZlNjVkRHSjA0aTRoZU0zMDJjU1dwcTlESXozd2JOaE5QMDZydlFiczBhNQ?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News"
+    },
+    {
+      "title": "NHNN hút ròng hơn 15.000 tỷ trong tuần qua, áp lực thanh khoản ngắn hạn hạ nhiệt - VietnamBiz",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDc4ZWh6YlROc1JibWh3akU1b0pjRGJ6YjBCeTk3UmJKWnF5dTEycVNQcl9YWnhKb0VIMVZIRU5nY09KSHRwOEdFOXppNEVjeDdjSlgybkVkOU9ueER4MktlYjJkWkVsVG1zR1JVLVlXazN4NWxDRzNDTUJXajJyUzZmbEFkUFkwcjl3V2daSmJpMEhLVVVrOENNbFNXcWtYZUp3SThWNGNYaTR2SUZzY250LVM4OG40QS1lMw?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News"
+    },
+    {
+      "title": "Lạm phát hạ, vì sao lãi suất chưa thể giảm theo? - Baodautu.vn",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdS1WY016UUdjYlVsekNtNWlVNUVUWDFBMWVaYkV1alJRRUxpSzlOamRCOXFYWVEwSmVZY3d6eE9GNm02U1JJdjFMcFd3eXdud2s4M1AyVXlWT3h3d3hZN2k2RXItSkNIdGhKRnJ1RElQdHJoUEdVdE42cTZRbjN6cUdlSlpZUQ?oc=5",
+      "date": "2026-12-20",
+      "source": "Google News"
+    },
+    {
       "title": "USD tăng, lãi suất liên ngân hàng giảm mạnh vào cao điểm tín dụng cuối năm - Tin nhanh chứng khoán",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORDQ1Y0dJcnE0aGMyYU1yS0hHanlLZG9Mb0xyZmV4X2IwUGIwTlZBS2tHTWdnR0lxczhTa1dnRllqLWhYWW14X1FRX0ZsdlVCUE9mUzB3WkhOYWpiVlJMWDg2SHU1TDB5cVRoTGdTcmlvTmFoLU1XZnFoQzk1Z0REUHBmczVUTHFVRElCd0VlNmZjQWlrV0tCTG0tc1pNbDRUdUp0RVJFRDVVcGFKNThlTDZrUTdYaUdlVVhYazdnaULSAbwBQVVfeXFMT0NmX1l4aVY3cWtpbGRaM3RzWnQxNDhtR1RGVnJ5RFpESnV6endIamF0T2JHRDZrbjIxeVNDck13el9RWkJDQXBzcG5KYU9RYmtRWW1meTN4NVRyRHRvZTRxMHRfOTg4RldYN3lVZnZYeUtnbmVRS1FJRXk1aXByUnNoMVpEUGRad0JwbFI2bFJTR0dFUll6RHA3VFhvbktES0Y1V255QnBCeDVXQTF3MTlRTll6YVV2LUtEM2c?oc=5",
       "date": "2026-12-18",
@@ -3437,6 +3479,12 @@
     {
       "title": "4 ngân hàng được chuyên gia đánh giá hưởng lợi từ thay đổi chính sách thanh khoản - MoneyF",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSnZJenJmTWduX1ljU2doMlZOYmRJUlBLU0x5T2Y4ejN2QlBCQzJ5WG9XNHJWNHJzQ0dSa2xpMlZXa3BoZ0o3UzBGRloxUGxSQkdPRFRURUZ3eDUwYXZoMzlIRllTazgxY0VScm9vYlpSZ2ZMTFdWUml1czNpZGNxLTJn?oc=5",
+      "date": "2026-12-18",
+      "source": "Google News"
+    },
+    {
+      "title": "USD tăng, lãi suất liên ngân hàng giảm mạnh vào cao điểm tín dụng cuối năm - Baodautu.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNmRtNkJZbE45UzEzcWJNdDhrOE54RTBNRlJqdFVpU2lPeTNXR1NnYTJtTU1Wc3FuTlZMS3p1R2N5YldVTGZRZ1pDemdzR09Lb0FMd1NfUmdHU3hjSXJuZTRjcVotYVJrWENYUnM5dktLY3RmZUpoZ2tUaFVMSWM2UHdLdmdsNHpyZHF5YkM3ZFlBZU5Od0ozUTJvVjhXeUNScVI4bFhoQV9LQQ?oc=5",
       "date": "2026-12-18",
       "source": "Google News"
     },
@@ -3492,54 +3540,6 @@
       "title": "Ngân hàng Nhà nước bơm ròng 104.000 tỷ đồng trong tháng 11, cao nhất từ đầu năm - MoneyF",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN3NfdzFpVVhaengyY0lrSGFISldkNUFpOXZocXlHdWxQeHBDVW1zcUU1c0NQNVJfX25PQ3FBaXBFSFJjcndyUnJVNkpzX2tZNzhjbm5LSjBxakVRckpTaWlJRlVORnd2N0VialBwaGdEOXVqcW9XUEdIbjF4WE9UZktXbw?oc=5",
       "date": "2026-12-15",
-      "source": "Google News"
-    },
-    {
-      "title": "Dragon Capital lý giải nguyên nhân lãi suất huy động chưa giảm, ngân hàng ít có động lực bán USD cho NHNN - VietnamBiz",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdGMzakZNNkk5ZE1kdXB5Vk1yWC1uRlEza0dxWjJEOUE4ZWZKNTRrZFZxbnhQM3QyWEszaGExLVp6TnRYT3V6RjVraWJCM0RGUTFId3dKQ0dTS1JJMDVRbWJmUURUcmRjZUlfUFN1dUFUWXRscjR6dW1HTmg3aWdKZjY3Zk5HVm4yekhwOUJ3RmZ0dGczVmk0VmdlcDZ2dWQ2ZU5haFZrMnBLUWh5bTZuMFVIX04zMW9QNUt2V0hLZnNTcmlaeGZpaFdmamxWZUtCeWFnUDFJakt6NnNnVnc?oc=5",
-      "date": "2026-12-15",
-      "source": "Google News"
-    },
-    {
-      "title": "Tuần 07-11/12: NHNN tiếp tục rút ròng hơn 25,100 tỷ, lãi suất liên ngân hàng kỳ hạn dài tăng cao - Vietstock",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOEk0aHNleWpscklEUHN5dDBoWUppUHdWMVlHUFMweUpVdXF5RlNlTmYzRml3eHJ1akFBdGtMdnlvWWpqM3lDZjlTSXI5MTdUV3BjalNiNU5WZFNHWUgzTEFnajRyUTZyeDJfYjJ6eDJQcGtzNjE4bC1jSHBmc2dyRHhmSEI2YmF6MFRPbGp1bmFiSmUxUklQdFVDSTdqb3NPcU13TnViUmNpWnphamF1UkVZMVZibFF5TmkwS2RaNy0tZ2FQY2MtaW1xOEFGSlNqT2xn?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News"
-    },
-    {
-      "title": "Tuần 7-11/12: NHNN hút ròng gấp đôi tuần trước, lãi suất kỳ hạn 3 tháng chạm 8% - MoneyF",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUnVhQW81LUZnUG05eWVKVHkyLXNIdUhxY0NWNHM0TW1yNmVqTTlrTEpiUjlMcmJOYlZYU24wQ0w1TFVsd2tmUWNDeUtma0pDMmJNT09SOFA1eGRtTVVTN1dlNDZNV0V6YnhTOTUxQUtQODNSR3FvRWZuTW5jQ0Y0T19aQQ?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News"
-    },
-    {
-      "title": "NHNN tiếp tục hút ròng hơn 25.000 tỷ, lãi suất liên ngân hàng neo cao ở kỳ hạn dài - VietnamBiz",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOXYzV1BRTWxGUTlnR2prY3RfMWpfVjQyYUpXdnNKZ2dNSFFOcDhTSnZLbkYyc3pkU3h6UHBNNGM5QWp1N01BSmlmWHBDa0RRV0FyRjBlOUpHSy1teDRpamotTGpPa1dtUUVaUGxkQkVLMUxzeVhPOHFXRWU2UWpTa3Y4OGVSOWxJTkVJeVFXUnNqQkFtX1FPZHBXUUdSMDRQeUdRMkxYNVpWd2xaa0IzUEZNNXZvSDJmNGU4U2ZzWUU?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News"
-    },
-    {
-      "title": "Tuần 7-11/12: Ngân hàng Nhà nước hút ròng 25.149 tỷ đồng, lãi suất qua đêm neo mức 4,52% - Người Quan Sát",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalVrbEdXaFRHREZnTHl1NUpSWDFNS3h3eUpZS0dfOUxqNXdJdzhiMk05NjFfUmxIYi1xejVHLUczY0F2cFhJUEVzQl9Gc0lRMjN3MVJCU1g1S2hKMUVFTUhYd2NRWDdvX0lsUTlYWFNjcF9oRFVreU52eXp6YmdzSGx5RlhKM2lLOEM1YXZvRUJUaHQ1WUVwTmNPa3c3X3BwMkhyLWp5bk9mdnlwMHg5NTlscHdoNHB3OXJXbEVR?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News"
-    },
-    {
-      "title": "Dragon Capital: NHNN bơm tiền mạnh nhất từ đầu năm, lãi suất có cơ hội hạ nhiệt - MoneyF",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2NLdnRucUdRUjVpNWg0dVBpS1E0aGlBZ3M0aUYtVkJ1NnFoS3dQWnZjYkhlMDBFOURiN080WXgxZHJNWmRZenNMdE1PUzFtRlo5NzdYRDhEUXRPTGF6VnVNTF9oMGN1R3R2UFJrWXh4ZHlva2d4YS1RaVBlSTZiWnVn?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News"
-    },
-    {
-      "title": "Tuần 07-11/12: NHNN tiếp tục rút ròng hơn 25,100 tỷ, lãi suất liên ngân hàng kỳ hạn dài tăng cao - 24HMoney",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS1VwUnVCaDFheHlYUHZyUlFfTXc2a3VEeXhfeHU5TVBuWlJPN3BpWUNGcmxscjNZYUhQbkNld2lpUUJZNGt6amNldmg4anh0QWdNbE1TUUtoYXhoWFFOUGpaYjBPd2pVYlpsc09mYUlxdVFDQktvSC1oQzJhd2l1WFZUYUEwbDhQWjVwODlvTXRwVDZwZERTWm5CRDFIeE9yWDA4RHFSWjRyRVFtLTV2NXA4QUY0ZmlQcjZ4a0ZrS1ZZVnBaVERKMzNDemR1UUplSzBKeE9USUxCOTFseFB5X2VWcWlTbkdVQkE?oc=5",
-      "date": "2026-12-14",
-      "source": "Google News"
-    },
-    {
-      "title": "Tỷ giá USD/VND hạ nhiệt, thêm 3 ngân hàng giảm lãi suất huy động - CafeF",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHZIQnNQa2d0T1hHWk9JRzdWcXRjenl3WjVBOF9IbnVyc0psT1VDUldfc21TYkdTWW9vLXgya3JnVWViMkRncExvMU82QmhwTkNBZk5HellUTUNhaGNKZFc0OTlVVkxlQjVCQXl2TFYwdkEwRUFpLWVWMFJrTUYzcHNELU5EWkRUNDM4WEFXelV3d3BReTk3ZW55NmQ2SGc3bGhmenZn?oc=5",
-      "date": "2026-12-13",
       "source": "Google News"
     }
   ],
