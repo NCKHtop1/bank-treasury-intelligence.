@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-21T11:30:34.029Z",
+    "checkedAt": "2026-12-21T20:46:41.198Z",
     "tenors": [
       "ON",
       "1W",
@@ -3360,8 +3360,8 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-17",
-      "value": 4.17,
+      "date": "2026-12-18",
+      "value": 4.18,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
@@ -3489,6 +3489,18 @@
       "source": "Google News"
     },
     {
+      "title": "Lãi suất liên ngân hàng phân hóa mạnh: Lãi vay qua đêm lao dốc, kỳ hạn 2 tuần tăng vọt - Tin nhanh chứng khoán",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWjJtcDR1REtPMTFOLW8yVEsyY2xCZ21rY3B6cGR1SmV3a0p2clgwSnE1WU4xRVBWbjF3dERWTEF0VUpDaU5rLWRKeU5BR044d25hNk1hVVJYVGZRZS1Bd0dTVjRaQU02dXlPQURFV0l5OHBUbDlYNFd6WjlDLTNkaWhvTzYzVzFHbTItSmM1cGJWcGQyX3hjbFZFbEJZMFZuYVd6YmpRMzNTNlpZNXdLNk4xQ3FVcGZpTTBoXzBkSkkteC1ySkZJQnBvZUJHd03SAcsBQVVfeXFMTXhVYkZQMHdDQW1JS1lrU1YtUGZocTc4bE9vbDM5ekVKVGZSQzhLLTA4bHlnNVdtT1VHTy1DUUQ3ejkyMlBjajZwN2pLNGtWVnZaMWRyNjkzVjlDWkRTWnRUQmQtMzAtcTA4Sk5YTVRSOXczdkFrMzlPRnRGek1uUEp4MVdfNWtmdTFvQnI2blpDdGJUOVdOTTlDck5PXzVwRjFtSmZCNE9UYW1paXBaT1BGUzh6WWJqLTcxUHlzc3JDOEs0T01tdXVjSmc?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News"
+    },
+    {
+      "title": "Lãi suất liên ngân hàng hạ nhiệt, chi phí vốn ngân hàng vẫn tăng - Tạp chí Thương trường",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOW5jVS1qVmN0aWY2ZWJyVkNqNm9yRmZ1U2JtTnIweVIxaWd6SzBTelppUklJS2hjXzR4QUwtU2pob3c1dFlVLUd0cF9WMGZ3Y2xHMWlETzFoRnY1cWV5aExKRTlCMVVzbE5JRTU1Q05TcHdPbkxkZkFJeDdfMmRDSlBNb0Q5MVFhOG5aZEgtc3pzZkZMVHFCRExNMS11N1dWQUphRnRmTzR3SGhI?oc=5",
+      "date": "2026-12-21",
+      "source": "Google News"
+    },
+    {
       "title": "Lạm phát hạ, vì sao lãi suất chưa thể giảm theo? - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdS1WY016UUdjYlVsekNtNWlVNUVUWDFBMWVaYkV1alJRRUxpSzlOamRCOXFYWVEwSmVZY3d6eE9GNm02U1JJdjFMcFd3eXdud2s4M1AyVXlWT3h3d3hZN2k2RXItSkNIdGhKRnJ1RElQdHJoUEdVdE42cTZRbjN6cUdlSlpZUQ?oc=5",
       "date": "2026-12-20",
@@ -3527,18 +3539,6 @@
     {
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "date": "2026-12-17",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "date": "2026-12-17",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "date": "2026-12-17",
       "source": "Federal Reserve"
     }
