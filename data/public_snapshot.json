@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-21T20:46:41.198Z",
+    "checkedAt": "2026-12-22T05:31:02.383Z",
     "tenors": [
       "ON",
       "1W",
@@ -3367,8 +3367,8 @@
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-17",
-      "value": 4.99,
+      "date": "2026-12-18",
+      "value": 4.98,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -3422,6 +3422,12 @@
     }
   ],
   "news": [
+    {
+      "title": "Lãi suất liên ngân hàng kỳ hạn 1 tháng tăng vọt lên 8,5%/năm - Baodautu.vn",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObUVubmVwOW9SUVRVOElpTFNLQ2g3YlZLNTRWY3ZLWGlTMHgtcmlKT3lUWXZsZVRzSDZCakw4OU5Hd0Q5bnYxR3hsVWRYallVWEF6aHVCaDVpdk1pNHFLUWxFejFDdXVET25HWE01azRMUjZGS0trN1A5Vno4ektjV0xwdzN2M01xMlJJWnRydlhVNzZE?oc=5",
+      "date": "2026-12-22",
+      "source": "Google News"
+    },
     {
       "title": "Lãi suất liên ngân hàng giảm mạnh, thêm nhiều ngân hàng hạ lãi suất huy động - CafeF",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMHQ1ZUdUMzNLTzAxLVNhRTZuM3EzWVVIa1V0dEs5Vng3QWFYVEdBcWJ2MWlkNE1QaVYzb2Q2a0xQLWFibFZqbEFWQllJQUZwanA4NmVyanFzWHgtNkdGMjZic0NJMjd2T1FTcG85TnE5QnI4WTVTY3U0Y3BFNEtZVGVhcUIxT2NXLTJuMks5eEFyUklpVGd5enRYTlJ3Y0ZJNlJzV1lVVmNtVElicWJPLXJ4RXF6QQ?oc=5",
@@ -3501,6 +3507,12 @@
       "source": "Google News"
     },
     {
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "date": "2026-12-21",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "Lạm phát hạ, vì sao lãi suất chưa thể giảm theo? - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdS1WY016UUdjYlVsekNtNWlVNUVUWDFBMWVaYkV1alJRRUxpSzlOamRCOXFYWVEwSmVZY3d6eE9GNm02U1JJdjFMcFd3eXdud2s4M1AyVXlWT3h3d3hZN2k2RXItSkNIdGhKRnJ1RElQdHJoUEdVdE42cTZRbjN6cUdlSlpZUQ?oc=5",
       "date": "2026-12-20",
@@ -3529,18 +3541,6 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSnZJenJmTWduX1ljU2doMlZOYmRJUlBLU0x5T2Y4ejN2QlBCQzJ5WG9XNHJWNHJzQ0dSa2xpMlZXa3BoZ0o3UzBGRloxUGxSQkdPRFRURUZ3eDUwYXZoMzlIRllTazgxY0VScm9vYlpSZ2ZMTFdWUml1czNpZGNxLTJn?oc=5",
       "date": "2026-12-18",
       "source": "Google News"
-    },
-    {
-      "title": "USD tăng, lãi suất liên ngân hàng giảm mạnh vào cao điểm tín dụng cuối năm - Baodautu.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNmRtNkJZbE45UzEzcWJNdDhrOE54RTBNRlJqdFVpU2lPeTNXR1NnYTJtTU1Wc3FuTlZMS3p1R2N5YldVTGZRZ1pDemdzR09Lb0FMd1NfUmdHU3hjSXJuZTRjcVotYVJrWENYUnM5dktLY3RmZUpoZ2tUaFVMSWM2UHdLdmdsNHpyZHF5YkM3ZFlBZU5Od0ozUTJvVjhXeUNScVI4bFhoQV9LQQ?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News"
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "date": "2026-12-17",
-      "source": "Federal Reserve"
     }
   ],
   "fxHistory": [
