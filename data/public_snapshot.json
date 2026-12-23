@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-22T13:28:20.291Z",
+    "checkedAt": "2026-12-23T04:45:27.412Z",
     "tenors": [
       "ON",
       "1W",
@@ -3507,8 +3507,8 @@
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-18",
-      "value": 4.98,
+      "date": "2026-12-21",
+      "value": 5.02,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -3562,6 +3562,24 @@
     }
   ],
   "news": [
+    {
+      "title": "Lãi suất liên ngân hàng biến động trái chiều, NHNN hút ròng hơn 15.169 tỷ đồng - Tạp chí Doanh nhân trẻ",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEFtMHJ1NDhUTHdXSjJ3MWtsOGtfLWl3UFA4dGpqYWxYdDFaWEhkaU9mei1FVWZnM01fa1lUNWZ3SXB5V1h5aUM4MXo0eDh5Mi14WWJtTXNNM3d0VXcyNlNfcC1vdTJ2bTNDbFdxakRNYnNRT1lVX3B3RTJOT0c1NktiU1o2Z2lwa1FDVmJ3eU00TW9xSkl2c3dQanpYWGtVaVdyeGlzc2JHdXhvMVI4SWo1T25Wdzg?oc=5",
+      "date": "2026-12-23",
+      "source": "Google News"
+    },
+    {
+      "title": "Chủ động điều tiết thanh khoản ngân hàng, bảo đảm dòng vốn tín dụng - CafeF",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVjg3ZHk5NHQ2a0VNdHd2NXlBMTdZTEVnVjVRdjBaOWtTT0MxdkNoZm03WFRHRnRZbUkxMHVUTkR2MDJMY1gtRHdEd1YzbnE0QzEyZkZvTXl1VEhjN040WUJXMjFyT2RjWGZFM0NvdVFZX2NjNTk5U0kyQVp5YmdZd29rNC03bjk4b2xnN011RjNoMjdoZ0tRak9aaWNSdHA5RXpIVktCT0E2Zw?oc=5",
+      "date": "2026-12-23",
+      "source": "Google News"
+    },
+    {
+      "title": "Lãi suất năm 2027 khó giảm sâu trước áp lực tỷ giá, sức ép vốn - Tạp chí Doanh nhân trẻ",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQXzc3Wm11RWdtM29HVEhXLVQtT3NaeEZRc29SSVRORC1IUkN5anZuNjlmVk1rZkpPTzBDanlkaFM2ZHV6WWtiM3cwZVhKWUdWQ1VyWjNCY1JPNkFHWHBQN3kxc0trdm5MaWVGbzhPUGQxekJ0RGhMZ0hYdXYxVkg0aGxpNF9mUjZXdnRuTlVGbGlFbG1hOEVudjU5bDRvdFF2cGow?oc=5",
+      "date": "2026-12-23",
+      "source": "Google News"
+    },
     {
       "title": "Lãi suất liên ngân hàng kỳ hạn 1 tháng tăng vọt lên 8,5%/năm - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObUVubmVwOW9SUVRVOElpTFNLQ2g3YlZLNTRWY3ZLWGlTMHgtcmlKT3lUWXZsZVRzSDZCakw4OU5Hd0Q5bnYxR3hsVWRYallVWEF6aHVCaDVpdk1pNHFLUWxFejFDdXVET25HWE01azRMUjZGS0trN1A5Vno4ektjV0xwdzN2M01xMlJJWnRydlhVNzZE?oc=5",
@@ -3662,24 +3680,6 @@
       "title": "Lạm phát hạ, vì sao lãi suất chưa thể giảm theo? - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdS1WY016UUdjYlVsekNtNWlVNUVUWDFBMWVaYkV1alJRRUxpSzlOamRCOXFYWVEwSmVZY3d6eE9GNm02U1JJdjFMcFd3eXdud2s4M1AyVXlWT3h3d3hZN2k2RXItSkNIdGhKRnJ1RElQdHJoUEdVdE42cTZRbjN6cUdlSlpZUQ?oc=5",
       "date": "2026-12-20",
-      "source": "Google News"
-    },
-    {
-      "title": "Lãi suất liên ngân hàng giảm mạnh, thêm nhiều ngân hàng hạ lãi suất huy động - Thời Báo Ngân Hàng",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0I1NThobTduYndKcFRQOWx4cWZqN2JYTmtWTHJhTmZQUm9aRlZ1WlBSbUFkQjNHNEpmSi1xQzR5VThoTVNKcnViMmRPRW11UUprY3JWdGJUVjRHZG9JM0Q5V1BlNWprV3FoRW9mWnpYS1E0azZIbmg2REE1UHhZNHNESnBtc241dzBLeUF4TWJwZEhwdjFNTmxQQjlRN0xEUk5TTjlnY3ZOMzd4MHVmcE9ydXc?oc=5",
-      "date": "2026-12-20",
-      "source": "Google News"
-    },
-    {
-      "title": "USD tăng, lãi suất liên ngân hàng giảm mạnh vào cao điểm tín dụng cuối năm - Tin nhanh chứng khoán",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORDQ1Y0dJcnE0aGMyYU1yS0hHanlLZG9Mb0xyZmV4X2IwUGIwTlZBS2tHTWdnR0lxczhTa1dnRllqLWhYWW14X1FRX0ZsdlVCUE9mUzB3WkhOYWpiVlJMWDg2SHU1TDB5cVRoTGdTcmlvTmFoLU1XZnFoQzk1Z0REUHBmczVUTHFVRElCd0VlNmZjQWlrV0tCTG0tc1pNbDRUdUp0RVJFRDVVcGFKNThlTDZrUTdYaUdlVVhYazdnaULSAbwBQVVfeXFMT0NmX1l4aVY3cWtpbGRaM3RzWnQxNDhtR1RGVnJ5RFpESnV6endIamF0T2JHRDZrbjIxeVNDck13el9RWkJDQXBzcG5KYU9RYmtRWW1meTN4NVRyRHRvZTRxMHRfOTg4RldYN3lVZnZYeUtnbmVRS1FJRXk1aXByUnNoMVpEUGRad0JwbFI2bFJTR0dFUll6RHA3VFhvbktES0Y1V255QnBCeDVXQTF3MTlRTll6YVV2LUtEM2c?oc=5",
-      "date": "2026-12-18",
-      "source": "Google News"
-    },
-    {
-      "title": "Dự báo mới về lãi suất huy động năm 2027 - CafeF",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR3Y2aFhPc09NalZ1ZHZOUGtfc2FfaXh6dG5PcFladHZKSGFxTHpBNVZvLWU4TjRmU2RUQWRzLVJZYUhBV0d5RFB2NWJpRFMyNmVpQnpHYnREQ3Y1WnpGYy1OajJ1ckVITXhaanpxM3hNM1dhTE9kamt6WmM4WEpXNFh0VTZtd3c?oc=5",
-      "date": "2026-12-18",
       "source": "Google News"
     }
   ],
