@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-23T11:59:01.197Z",
+    "checkedAt": "2026-12-23T18:55:10.042Z",
     "tenors": [
       "ON",
       "1W",
@@ -3450,6 +3450,76 @@
       "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
       "quality": "public_observed",
       "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-22",
+      "tenor": "ON",
+      "rate_pct": 2.79,
+      "published_on": "2026-12-22",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-22",
+      "tenor": "1W",
+      "rate_pct": 3.32,
+      "published_on": "2026-12-22",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-22",
+      "tenor": "2W",
+      "rate_pct": 8.25,
+      "published_on": "2026-12-22",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-22",
+      "tenor": "1M",
+      "rate_pct": 8.56,
+      "published_on": "2026-12-22",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-22",
+      "tenor": "3M",
+      "rate_pct": 8.59,
+      "published_on": "2026-12-22",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-22",
+      "tenor": "6M",
+      "rate_pct": 7.56,
+      "published_on": "2026-12-22",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-22",
+      "tenor": "9M",
+      "rate_pct": 9.6,
+      "published_on": "2026-12-22",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
     }
   ],
   "marketQuotes": [
@@ -3500,7 +3570,7 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": 4.17,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
@@ -3581,7 +3651,7 @@
       "source": "Google News"
     },
     {
-      "title": "Tín dụng tăng 15,5%, dư nợ nền kinh tế vượt 21,49 triệu tỷ đồng - hangthat.thuonghieucongluan.com.vn",
+      "title": "Tín dụng tăng 15,5%, dư nợ nền kinh tế vượt 21,49 triệu tỷ đồng - Hangthat.vn",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeEVMRi0tdndoWGZyV1A5QW9GUEtRd2QyR1ZyNXlSQzhrMGtweXl1LTc1V0tkTjN5M1FmbmZrU0NneWtCYW1JMlVpSFZTMG9WcWRieGtTdU1oQXN0b1hnQmJWeGxRaG1mWUJZc0xnTmZWdWZTZkt4RTk3S3dTdDZqMDJYYTJOTGU1ai1OcGx3TTlJanlqRzdvZGE3b04yVGJhalB1VHY0X2FTWi1EVGl2dUFhSzRScnQ2?oc=5",
       "date": "2026-12-23",
       "source": "Google News"
