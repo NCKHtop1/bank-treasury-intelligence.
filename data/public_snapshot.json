@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-24T04:51:16.203Z",
+    "checkedAt": "2026-12-24T12:06:48.311Z",
     "tenors": [
       "ON",
       "1W",
@@ -3520,6 +3520,76 @@
       "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
       "quality": "public_observed",
       "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-23",
+      "tenor": "ON",
+      "rate_pct": 2.23,
+      "published_on": "2026-12-23",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-23",
+      "tenor": "1W",
+      "rate_pct": 3.09,
+      "published_on": "2026-12-23",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-23",
+      "tenor": "2W",
+      "rate_pct": 8.49,
+      "published_on": "2026-12-23",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-23",
+      "tenor": "1M",
+      "rate_pct": 8.68,
+      "published_on": "2026-12-23",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-23",
+      "tenor": "3M",
+      "rate_pct": 8.55,
+      "published_on": "2026-12-23",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-23",
+      "tenor": "6M",
+      "rate_pct": 8.46,
+      "published_on": "2026-12-23",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-23",
+      "tenor": "9M",
+      "rate_pct": 9.6,
+      "published_on": "2026-12-23",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
     }
   ],
   "marketQuotes": [
@@ -3645,6 +3715,18 @@
       "source": "Google News"
     },
     {
+      "title": "Áp lực lãi suất, thanh khoản ngân hàng và sự dịch chuyển dòng tiền trên thị trường chứng khoán - Vietstock",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeXJzQ3Y3ZFhLU0g3QWZIUzQ1S3BUdF9RT2lnZ05iVzBvYW0zeU1nSnRWcnphUWZDYm5WRmZQaUhlNTBlQ2dCTlBjYW9PZUQxQS1Ga01wQWNFb1YzV2VVaVdYN2Z2dkg0ZW1MWVIza2pPeW5YYXZ1OVpwRTBMdkFtcl90bGlrSUZnaEhjaWpuSG9KMXBfNmNKMVYweGo2b0cyaDVXcFNmNEg4RmdjVkN3YkYyajNoUVN4RXRmV2Fkb2twdlBTZVFZb014Q193Nl9vVWlKQw?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News"
+    },
+    {
+      "title": "Ngân hàng Nhà nước bơm tiền, lãi suất liên ngân hàng giảm - Báo Thanh Niên",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjRZRVpUVDNzdmdjdEs5MHlvWWUxckx4SjBLWkllbno0YzRac0Fmb0ltWlB2SDZNLTIyaUNDSG5rc3o2VnJrUkFNbjExZzBQRjJXQmh0Q2l5WklVQWZPZ053a1U5MDBPMjA0RW1ISXhzNUFXOW9nMUNiSUszLUQwVlY5ak1tc2UwWUdub2h3WlRsbm02WmNyclJ1SU9aRS1DQlE?oc=5",
+      "date": "2026-12-24",
+      "source": "Google News"
+    },
+    {
       "title": "Lãi suất liên ngân hàng biến động trái chiều, NHNN hút ròng hơn 15.169 tỷ đồng - Tạp chí Doanh nhân trẻ",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEFtMHJ1NDhUTHdXSjJ3MWtsOGtfLWl3UFA4dGpqYWxYdDFaWEhkaU9mei1FVWZnM01fa1lUNWZ3SXB5V1h5aUM4MXo0eDh5Mi14WWJtTXNNM3d0VXcyNlNfcC1vdTJ2bTNDbFdxakRNYnNRT1lVX3B3RTJOT0c1NktiU1o2Z2lwa1FDVmJ3eU00TW9xSkl2c3dQanpYWGtVaVdyeGlzc2JHdXhvMVI4SWo1T25Wdzg?oc=5",
       "date": "2026-12-23",
@@ -3737,18 +3819,6 @@
     {
       "title": "NHNN hút ròng hàng chục nghìn tỷ đồng, áp lực lãi suất cuối năm ra sao? - Nhaquanly",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVUyejRVTVRfY0k5RFB6bHlvTG9aeTEyc0MxdFFzQkdMZVNZRkl5dll2akhsNFFfbTZpXzZLNUFLLVdsWERtZXY4YXhYRm8yMDBkR0FSRE9NSFlvZUhxS1gwQWl6UXZXc3UzTFB1NUVPa1NWclByQm5LZlNjVkRHSjA0aTRoZU0zMDJjU1dwcTlESXozd2JOaE5QMDZydlFiczBhNQ?oc=5",
-      "date": "2026-12-21",
-      "source": "Google News"
-    },
-    {
-      "title": "NHNN hút ròng hơn 15.000 tỷ trong tuần qua, áp lực thanh khoản ngắn hạn hạ nhiệt - VietnamBiz",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTDc4ZWh6YlROc1JibWh3akU1b0pjRGJ6YjBCeTk3UmJKWnF5dTEycVNQcl9YWnhKb0VIMVZIRU5nY09KSHRwOEdFOXppNEVjeDdjSlgybkVkOU9ueER4MktlYjJkWkVsVG1zR1JVLVlXazN4NWxDRzNDTUJXajJyUzZmbEFkUFkwcjl3V2daSmJpMEhLVVVrOENNbFNXcWtYZUp3SThWNGNYaTR2SUZzY250LVM4OG40QS1lMw?oc=5",
-      "date": "2026-12-21",
-      "source": "Google News"
-    },
-    {
-      "title": "Lãi suất liên ngân hàng phân hóa, NHNN hút ròng hơn 15.000 tỷ đồng trong tuần 14/12 - 18/12 - Nhịp sống kinh doanh",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQal80VUhncGducXhLNGYxRXRsOVg5ZlY2LWR6RWVuZWVpbHhDMlVHczBDbnBPMUFEY3ZpOEphQjFqWkQySWg3NkE3NDhHbE1IZmdNelI3ZTkxRHRwV0Z4NzBXb1lsZ1RxYUFBSm0tU3l0V3FRRTRZTkFoWDJiaUMzdm5wT2hESFprSFR3ODRGeU5rSmFqaElLcW8ydEZLUnpEV3VmRkd0X0h3SlJpWTY1UUVraVNhaWJaUFFURjdSTVVpVVo5TDhn?oc=5",
       "date": "2026-12-21",
       "source": "Google News"
     }
