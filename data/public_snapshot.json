@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-24T12:06:48.311Z",
+    "checkedAt": "2026-12-25T04:37:19.681Z",
     "tenors": [
       "ON",
       "1W",
@@ -3640,8 +3640,8 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-22",
-      "value": 4.17,
+      "date": "2026-12-23",
+      "value": 4.19,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
@@ -3703,6 +3703,12 @@
   ],
   "news": [
     {
+      "title": "Lãi suất năm 2026: Bài toán cân bằng giữa áp lực tỷ giá và mục tiêu hỗ trợ tăng trưởng | Fili Longform - Fili.vn",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZmtCNlZockhxVjlMTkppSGFTTDAxU3U2X2lzQUhGSHN6bWYwb3lDRTZkMHVsd1ZqZ0VDTW5jWnZxUk9vOGlta0ZFMVd1ajBza19objFJdVlIMGRBNmdEYmRpN2V1NWlyaTdFQi1taHVlWDMxY0w3bG92ajNtUW9RY3g4eC1FWFF0WnozT3JGYkhKOHRvZi12NnU5SFM4SUwwM3hlLW1TYXE4eGlJdmtWNjlSVHU3VjB1azBWZXNVVnVoVmM?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News"
+    },
+    {
       "title": "Ngân hàng Nhà nước quay đầu bơm ròng, lãi suất liên ngân hàng kỳ hạn 2 tuần lên 8,75% - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0doZW81Y09DaHlTcG5hN3FtQzU0Z1JFTUJKbkQ2QkotOUlQd29hOF9WdUJ4SElHd1M2NkV5Wlc4UU1JOVdGTlE2Rm1NQ292Wmo3TGFHVUNWa2U5OTJWQ3QyUDM1N1I1X19qUEFxdU13TElKbFMwaG5WeFdnWGF1UHkyNFA5Q2haR2xyQmJaR3JzTFA4Q3JUWkJibDJQRGlIRWJrSm1MdEk0YmJITENuSnU5WXZSQQ?oc=5",
       "date": "2026-12-24",
@@ -3721,7 +3727,7 @@
       "source": "Google News"
     },
     {
-      "title": "Ngân hàng Nhà nước bơm tiền, lãi suất liên ngân hàng giảm - Báo Thanh Niên",
+      "title": "Ngân hàng Nhà nước bơm tiền, lãi suất liên ngân hàng giảm - Thanh Niên",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjRZRVpUVDNzdmdjdEs5MHlvWWUxckx4SjBLWkllbno0YzRac0Fmb0ltWlB2SDZNLTIyaUNDSG5rc3o2VnJrUkFNbjExZzBQRjJXQmh0Q2l5WklVQWZPZ053a1U5MDBPMjA0RW1ISXhzNUFXOW9nMUNiSUszLUQwVlY5ak1tc2UwWUdub2h3WlRsbm02WmNyclJ1SU9aRS1DQlE?oc=5",
       "date": "2026-12-24",
       "source": "Google News"
@@ -3781,6 +3787,12 @@
       "source": "Google News"
     },
     {
+      "title": "Sáng 23/12, NHNN họp báo thông tin về điều hành lãi suất, tỷ giá, tăng trưởng tín dụng,... - CafeF",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbGV2SEZ4UFo3ai1ybkc5alZSZW5WV1dlRGUxNmRVLWRVU3ZoNllINjBCTnhFbjhONVJCcnYwTEVsdGJwejJzeUVPbEt3eG8yT2tCbHdhcGh0QWlsU01DcGdXdFlGakpVdEkxei1rWHhEMzdsNy0xZ05DMWM4Y0dDcXZFbkJZWC1jNHVycE1DWWs3eE9tMFZfcGpwa3o0bktHLXJjNmZUNGxLZzN0cXdMc3BldGI1clFJNElBT1RXVQ?oc=5",
+      "date": "2026-12-23",
+      "source": "Google News"
+    },
+    {
       "title": "Lãi suất liên ngân hàng kỳ hạn 1 tháng tăng vọt lên 8,5%/năm - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObUVubmVwOW9SUVRVOElpTFNLQ2g3YlZLNTRWY3ZLWGlTMHgtcmlKT3lUWXZsZVRzSDZCakw4OU5Hd0Q5bnYxR3hsVWRYallVWEF6aHVCaDVpdk1pNHFLUWxFejFDdXVET25HWE01azRMUjZGS0trN1A5Vno4ektjV0xwdzN2M01xMlJJWnRydlhVNzZE?oc=5",
       "date": "2026-12-22",
@@ -3807,18 +3819,6 @@
     {
       "title": "Lãi suất liên ngân hàng giảm mạnh, ngân hàng tiếp tục hạ lãi suất huy động - thitruongtaichinhtiente.vn",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcHo1LXJWMnlScFdUX2MtejFzLVBHRjFzdENpS2ZFYkxTcVFLVjRKaDlFV2U4SWRSMUVaaGZpaE9fTU5xUlk2SXdzQmp1dnJkSnpiRXAxMk90V3ZWYmk2b2FZUVVWQU5rMW1GX09yTWJmOEJFZnl5MjZ2MU5mb0E2amo0d2UwUll1S1A4TFVhMUJYQ09zQTRvemVSMzFZd0MxTDcwOUdMVGs4NE0xSFFpeVJIUDhXaWxIQmVJ?oc=5",
-      "date": "2026-12-21",
-      "source": "Google News"
-    },
-    {
-      "title": "Tuần 14-18/12: NHNN tiếp tục rút ròng gần 15,200 tỷ, lãi suất liên ngân hàng qua đêm giảm về 2% - Vietstock",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOUg1ME5teDkyaGQ2amRiLVo3TU1wcVI5QWs5U0xRT0haa0dCWlZFVGxIa2lqa0liTm10YktrY0dqUEc2QzlIX0lrWE5hbE9NUmswbWU4b0ozVnR2YnpNdEpNaDhnQkxQeXU2OTBzY3BlT2Y0Mzd3TmNrckpoc1prWmhlSnVTWUlZTXRWdGp3WjZsQmQwdFFTLVRZYnZSck02bjB6dFdDeV9xYWNoREhMWDZNR19nN2VGdDVyZVlsOGZtZ1l0cXBVaFJ5R0MwZVE4?oc=5",
-      "date": "2026-12-21",
-      "source": "Google News"
-    },
-    {
-      "title": "NHNN hút ròng hàng chục nghìn tỷ đồng, áp lực lãi suất cuối năm ra sao? - Nhaquanly",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVUyejRVTVRfY0k5RFB6bHlvTG9aeTEyc0MxdFFzQkdMZVNZRkl5dll2akhsNFFfbTZpXzZLNUFLLVdsWERtZXY4YXhYRm8yMDBkR0FSRE9NSFlvZUhxS1gwQWl6UXZXc3UzTFB1NUVPa1NWclByQm5LZlNjVkRHSjA0aTRoZU0zMDJjU1dwcTlESXozd2JOaE5QMDZydlFiczBhNQ?oc=5",
       "date": "2026-12-21",
       "source": "Google News"
     }
