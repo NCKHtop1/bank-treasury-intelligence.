@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-25T11:55:46.843Z",
+    "checkedAt": "2026-12-25T18:21:26.879Z",
     "tenors": [
       "ON",
       "1W",
@@ -3590,6 +3590,76 @@
       "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
       "quality": "public_observed",
       "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-24",
+      "tenor": "ON",
+      "rate_pct": 4.27,
+      "published_on": "2026-12-24",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-24",
+      "tenor": "1W",
+      "rate_pct": 4.45,
+      "published_on": "2026-12-24",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-24",
+      "tenor": "2W",
+      "rate_pct": 8.66,
+      "published_on": "2026-12-24",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-24",
+      "tenor": "1M",
+      "rate_pct": 8.82,
+      "published_on": "2026-12-24",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-24",
+      "tenor": "3M",
+      "rate_pct": 8.61,
+      "published_on": "2026-12-24",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-24",
+      "tenor": "6M",
+      "rate_pct": 8.9,
+      "published_on": "2026-12-24",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
+    },
+    {
+      "date": "2026-12-24",
+      "tenor": "9M",
+      "rate_pct": 9.6,
+      "published_on": "2026-12-24",
+      "source": "NHNN · Dữ Liệu Kinh Tế",
+      "source_url": "https://dulieukinhte.com/du-lieu/lai-suat-dieu-hanh-lien-ngan-hang-391",
+      "quality": "public_observed",
+      "source_type": "sbv_daily_average"
     }
   ],
   "marketQuotes": [
@@ -3727,6 +3797,18 @@
       "source": "Google News"
     },
     {
+      "title": "Ngân hàng Nhà nước bơm ròng 12.101 tỷ đồng phiên 25/12 - Người Quan Sát",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFlXbzVDVXV3ZUpqTmtfVFdBc0paR2V6T25COGp5ZVZOaUdZREwyYWZYMzZzNkZNZzNXYmhhOVluazhud3Y3ZFMzWEdFM2RzY3ljbXRZOEkweUtOSHhKM2dJRlFzZlZwbDdBR21URHZEQm03RGZTQWZCR2VkNGVZY2tGcHVNeElVVndZVTZWOF96ZWtO?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News"
+    },
+    {
+      "title": "Ngân hàng Nhà nước tiếp tục chào hoán đổi 1 tỷ USD, rút ngắn kỳ hạn từ 6 tháng xuống 7 ngày - VietnamBiz",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2J3OXhJN05MaXRhNHp3di1qd3ZXM3pyNTFGVllJcm5ROVBFWUw4TnRUMi1xVTUyMUtYeGZZY2ZweGtZNUVXeUZ0Z05SMEJ6TTJOX2pzUXZFZFVpa0ZjOHM2eEJVZ2FuV0VpbjdfTWVyOHlPcXU4VzlocWo1dlF3YmhWT1JYU3h6V1RKbzJqODhzY19OUzhzSjdfSVlOWmRjR00xelpnLTBHUUY3ZTU5WUR4eU9sNjh3VkR2TEY3NEpGME95N3BwaUpWUG5ldw?oc=5",
+      "date": "2026-12-25",
+      "source": "Google News"
+    },
+    {
       "title": "Ngân hàng Nhà nước quay đầu bơm ròng, lãi suất liên ngân hàng kỳ hạn 2 tuần lên 8,75% - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0doZW81Y09DaHlTcG5hN3FtQzU0Z1JFTUJKbkQ2QkotOUlQd29hOF9WdUJ4SElHd1M2NkV5Wlc4UU1JOVdGTlE2Rm1NQ292Wmo3TGFHVUNWa2U5OTJWQ3QyUDM1N1I1X19qUEFxdU13TElKbFMwaG5WeFdnWGF1UHkyNFA5Q2haR2xyQmJaR3JzTFA4Q3JUWkJibDJQRGlIRWJrSm1MdEk0YmJITENuSnU5WXZSQQ?oc=5",
       "date": "2026-12-24",
@@ -3745,7 +3827,7 @@
       "source": "Google News"
     },
     {
-      "title": "Ngân hàng Nhà nước bơm tiền, lãi suất liên ngân hàng giảm - Thanh Niên",
+      "title": "Ngân hàng Nhà nước bơm tiền, lãi suất liên ngân hàng giảm - Báo Thanh Niên",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjRZRVpUVDNzdmdjdEs5MHlvWWUxckx4SjBLWkllbno0YzRac0Fmb0ltWlB2SDZNLTIyaUNDSG5rc3o2VnJrUkFNbjExZzBQRjJXQmh0Q2l5WklVQWZPZ053a1U5MDBPMjA0RW1ISXhzNUFXOW9nMUNiSUszLUQwVlY5ak1tc2UwWUdub2h3WlRsbm02WmNyclJ1SU9aRS1DQlE?oc=5",
       "date": "2026-12-24",
       "source": "Google News"
@@ -3808,18 +3890,6 @@
       "title": "Sáng 23/12, NHNN họp báo thông tin về điều hành lãi suất, tỷ giá, tăng trưởng tín dụng,... - CafeF",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbGV2SEZ4UFo3ai1ybkc5alZSZW5WV1dlRGUxNmRVLWRVU3ZoNllINjBCTnhFbjhONVJCcnYwTEVsdGJwejJzeUVPbEt3eG8yT2tCbHdhcGh0QWlsU01DcGdXdFlGakpVdEkxei1rWHhEMzdsNy0xZ05DMWM4Y0dDcXZFbkJZWC1jNHVycE1DWWs3eE9tMFZfcGpwa3o0bktHLXJjNmZUNGxLZzN0cXdMc3BldGI1clFJNElBT1RXVQ?oc=5",
       "date": "2026-12-23",
-      "source": "Google News"
-    },
-    {
-      "title": "Phiên 23/12: NHNN bơm ròng 5.755 tỷ đồng, lãi suất qua đêm xuống mức 2,6% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuOG9UcjA5WnVYV3lvUGZPMDlaRnpFT0hfdXZRUFNXaXJ3bmhyeFR1RGFTai1Jdkp6U0VCTjVpXzJOMXBMSEVOU0htcm5RbmZUdkRTVHdlc2g4a3JzYUJ0SGhCTjVSdG1IdGdrWmln?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News"
-    },
-    {
-      "title": "Lãi suất liên ngân hàng kỳ hạn 1 tháng tăng vọt lên 8,5%/năm - Baodautu.vn",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObUVubmVwOW9SUVRVOElpTFNLQ2g3YlZLNTRWY3ZLWGlTMHgtcmlKT3lUWXZsZVRzSDZCakw4OU5Hd0Q5bnYxR3hsVWRYallVWEF6aHVCaDVpdk1pNHFLUWxFejFDdXVET25HWE01azRMUjZGS0trN1A5Vno4ektjV0xwdzN2M01xMlJJWnRydlhVNzZE?oc=5",
-      "date": "2026-12-22",
       "source": "Google News"
     }
   ],
