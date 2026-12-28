@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-28T04:45:27.515Z",
+    "checkedAt": "2026-12-28T13:54:09.467Z",
     "tenors": [
       "ON",
       "1W",
@@ -3710,8 +3710,8 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-23",
-      "value": 4.19,
+      "date": "2026-12-24",
+      "value": 4.22,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
@@ -3803,6 +3803,18 @@
       "source": "Google News"
     },
     {
+      "title": "NHNN tăng cường hoán đổi ngoại tệ, bổ sung vốn ngắn hạn cho ngân hàng - Tạp chí Thương trường",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcVA1S1hYVHNGTWltOTZ4NXBNWGpzeEVjLTBOUUVNRjFJV1VnbjNKdEdoVTN5S09KM1VBc1U4NEsyNzlsZGREaU9jZ1dSck93NEJnbTlCdXRLTXlZMERoLXZlTUJ1Y1VleVpkdjg3anZGdnFTcFJsNXdkaEtRSDQ4WG9XUjdpcG1oRUVqek91VFRJZ1VfeF9NVG45UUNWVElDeGR6VjFubW9jR05UenllX09PRQ?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News"
+    },
+    {
+      "title": "Nghịch lý huy động vốn 2026: Lãi suất điều hành giữ nguyên, chi phí vay vẫn neo cao - Tạp chí Nhịp sống thị trường",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGRvMFFGUkpCN2JPV0YybHpaN095blJxcUJzT1FMdWhvYzhVakxlbm5JeE5VZlBqaWdTRkt4UFR0MF9hcXdJUkdQM3BzLV92emtzMzZuUDdLbTFKa0s3UUhZNGdKdUh0djV2QUM0Yi1odU00cm16VnU2Vm12X1NuQl85VW0ySHZRanAyZzlqYTNKRy0xR0JQWXdqWmFMRzFLcnBDRjNGTFZaTWlON0JJNl9TS2ktV1k?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News"
+    },
+    {
       "title": "NHNN quay đầu bơm ròng hơn 36.500 tỷ trong tuần qua, lãi suất liên ngân hàng 1 tháng tiến gần 9% - VietnamBiz",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSmNMa1EtZENwY01GRkJoRnFGM2tpZTdXcXVBYl9xSGo4S0JuUEJMN3BsNVZ5NnBkTzFpM1VlNGdVN0VnTjlMYVUtYVpEbE1HOVE4TFNsazk3U1dhZEtKWmdWclE0WkFJZkQ5TjlvLVVpdm83MHVGVlR2WVdaOTVjd0g1R3JHX2IwOXpOckpsMjlNQ0ZQeDlKOERKLTdMOUozLXE2Nlc0ZEpERFh3dEh1MEo3bjAwTGQ2MFJkUWZXTHlyaTRBNWxGM21HYmQzLWgwQ3c?oc=5",
       "date": "2026-12-27",
@@ -3818,6 +3830,12 @@
       "title": "Thanh khoản cuối năm và bài toán ổn định mặt bằng lãi suất - Tạp chí Thương trường",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQazltQTQxanluZFF2eHlpOU13TGx6b29DeHcxSEJDV0p0VWZKOWRBU3hySDN6LWVEMGNQb2JiWENvbE5RUnVzbEZsaUtZTEJ6R3RENjdBZHFwOTdXZUtuYURuMHFRaU9wek5US01JNDJ4S2JFcTNkYjNIRDlNSEw4dU5BR2N0Y3hJcVV6MVYtdGY0WjZITzhzRnhsY2Rib1cyOS1XNExn?oc=5",
       "date": "2026-12-27",
+      "source": "Google News"
+    },
+    {
+      "title": "Tuần qua, Ngân hàng Nhà nước bơm ròng hơn 36.555 tỷ đồng hỗ trợ thanh khoản - CafeF",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXpWUkw5bXRqeDZBczhnREZqWTNnTXFiUkdZRVk2NFFDNk5GQ2tUaWlwbXFWeWt2MlRmNU1Uc1NnNS0xMnhzdHZEZ0lGSmR0dnRnUmxfVXhodmpLNVFLWDFtbGFreDdRZXg3eTNmSXFGRmFnSUdPSGJUbTYzaVo3RThBaGp3TnNKN3R6ajU3M0FRQkt2M19GSV9FU1h5Y1dsZGRJcEltSlRLb0otNmdGQTNZSQ?oc=5",
+      "date": "2026-12-26",
       "source": "Google News"
     },
     {
@@ -3872,24 +3890,6 @@
       "title": "Áp lực lãi suất, thanh khoản ngân hàng và sự dịch chuyển dòng tiền trên thị trường chứng khoán - Vietstock",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeXJzQ3Y3ZFhLU0g3QWZIUzQ1S3BUdF9RT2lnZ05iVzBvYW0zeU1nSnRWcnphUWZDYm5WRmZQaUhlNTBlQ2dCTlBjYW9PZUQxQS1Ga01wQWNFb1YzV2VVaVdYN2Z2dkg0ZW1MWVIza2pPeW5YYXZ1OVpwRTBMdkFtcl90bGlrSUZnaEhjaWpuSG9KMXBfNmNKMVYweGo2b0cyaDVXcFNmNEg4RmdjVkN3YkYyajNoUVN4RXRmV2Fkb2twdlBTZVFZb014Q193Nl9vVWlKQw?oc=5",
       "date": "2026-12-24",
-      "source": "Google News"
-    },
-    {
-      "title": "Ngân hàng Nhà nước bơm tiền, lãi suất liên ngân hàng giảm - Thanh Niên",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjRZRVpUVDNzdmdjdEs5MHlvWWUxckx4SjBLWkllbno0YzRac0Fmb0ltWlB2SDZNLTIyaUNDSG5rc3o2VnJrUkFNbjExZzBQRjJXQmh0Q2l5WklVQWZPZ053a1U5MDBPMjA0RW1ISXhzNUFXOW9nMUNiSUszLUQwVlY5ak1tc2UwWUdub2h3WlRsbm02WmNyclJ1SU9aRS1DQlE?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News"
-    },
-    {
-      "title": "Lãi suất liên ngân hàng biến động trái chiều, NHNN hút ròng hơn 15.169 tỷ đồng - Tạp chí Doanh nhân trẻ",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEFtMHJ1NDhUTHdXSjJ3MWtsOGtfLWl3UFA4dGpqYWxYdDFaWEhkaU9mei1FVWZnM01fa1lUNWZ3SXB5V1h5aUM4MXo0eDh5Mi14WWJtTXNNM3d0VXcyNlNfcC1vdTJ2bTNDbFdxakRNYnNRT1lVX3B3RTJOT0c1NktiU1o2Z2lwa1FDVmJ3eU00TW9xSkl2c3dQanpYWGtVaVdyeGlzc2JHdXhvMVI4SWo1T25Wdzg?oc=5",
-      "date": "2026-12-23",
-      "source": "Google News"
-    },
-    {
-      "title": "Chủ động điều tiết thanh khoản ngân hàng, bảo đảm dòng vốn tín dụng - CafeF",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVjg3ZHk5NHQ2a0VNdHd2NXlBMTdZTEVnVjVRdjBaOWtTT0MxdkNoZm03WFRHRnRZbUkxMHVUTkR2MDJMY1gtRHdEd1YzbnE0QzEyZkZvTXl1VEhjN040WUJXMjFyT2RjWGZFM0NvdVFZX2NjNTk5U0kyQVp5YmdZd29rNC03bjk4b2xnN011RjNoMjdoZ0tRak9aaWNSdHA5RXpIVktCT0E2Zw?oc=5",
-      "date": "2026-12-23",
       "source": "Google News"
     }
   ],
