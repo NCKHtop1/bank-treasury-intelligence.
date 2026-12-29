@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-28T13:54:09.467Z",
+    "checkedAt": "2026-12-29T05:53:44.985Z",
     "tenors": [
       "ON",
       "1W",
@@ -3717,8 +3717,8 @@
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-22",
-      "value": 5.02,
+      "date": "2026-12-24",
+      "value": 5.04,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -3773,6 +3773,18 @@
   ],
   "news": [
     {
+      "title": "Lãi suất liên ngân hàng phân hóa mạnh, kỳ hạn 1 tuần tăng lên 9,5% - Baodautu.vn",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTVV5bHdXX0g1OXU3R3RLdGZGMDUySXZCQWZZTGZpWU1WVUY3VzFxRHFKd1BFRXF3bHdEYmIxVEY3Ui04WVgxTGJYY1QyZEJUa3oyVW13NnFoVjlZczF2Y1hQSmF6azBmT2dOdVhTdm94blY2U3VzaTkxT3Jid0VGZm9ZMWY4VUc2N2pTa0RTRTBiY21yUS1fbUZlazg?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News"
+    },
+    {
+      "title": "Ngân hàng vay nhau 8,7%, người gửi tiền vẫn nhận tối đa 7% - Chợ Giá",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXJKa1kyRVR0ZDJSZEVPdDByMmEtRVRZb0hMV1hkaHRUVjQ3bTNpQzRsSGR4WUkycjFpN2ctSVpybUVOUkpXeW5ENE5FUDJtV2kzZDZFR05kMUpUaXRKRm1nUFpZdlBfREItSURrTF9ZS25uZFRpd3FJZEo2LUlwQ0QySGFWSkkzUzFhV2wyRlZtbTE3alptQzVNVHc?oc=5",
+      "date": "2026-12-29",
+      "source": "Google News"
+    },
+    {
       "title": "Lãi suất liên ngân hàng kỳ hạn \"vắt sổ\" tăng vọt cuối năm - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjllQUh2QjRvV0RpNnRoX3hIMGpZeC1fZDNpVUhxdENuUGxJM1J6OEFvLURXWmJXSFBOeXJwdFFWUzVLNGo2aHJBUHFTNWVhSkFoTjRVOGFsU0xtUXEwd3A2T2NsMXhaVFRIc1pkalVLcENpUjY5TXhkRTRnQ21tV3lfV0R6dXVCcWpNUU9aN090Zw?oc=5",
       "date": "2026-12-28",
@@ -3811,6 +3823,12 @@
     {
       "title": "Nghịch lý huy động vốn 2026: Lãi suất điều hành giữ nguyên, chi phí vay vẫn neo cao - Tạp chí Nhịp sống thị trường",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGRvMFFGUkpCN2JPV0YybHpaN095blJxcUJzT1FMdWhvYzhVakxlbm5JeE5VZlBqaWdTRkt4UFR0MF9hcXdJUkdQM3BzLV92emtzMzZuUDdLbTFKa0s3UUhZNGdKdUh0djV2QUM0Yi1odU00cm16VnU2Vm12X1NuQl85VW0ySHZRanAyZzlqYTNKRy0xR0JQWXdqWmFMRzFLcnBDRjNGTFZaTWlON0JJNl9TS2ktV1k?oc=5",
+      "date": "2026-12-28",
+      "source": "Google News"
+    },
+    {
+      "title": "NHNN bơm ròng hơn 36.500 tỷ đồng, lãi suất liên ngân hàng áp sát 9% - Báo Tri thức và Cuộc sống",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcTBWcDNzUFZfREVPaHZ3Zkt5RnV3MEFiNVlBV1E4WndDM1ZVTk5SYnc3UnhaUXhaY0VKOVpITFpsSFYyd05WSUlCeWFIbEd3NkVmT1oxQVJLYmdDd3JBUWFMOXRkRmFTbXpSeHBrTnJrdnhIS2F2aUpYd0otUEtUSUpBQ0s4RWVQSTRfYm02Z2JUVkg0eUZjUF9vVlM5VXV0ODJEUUplLW0?oc=5",
       "date": "2026-12-28",
       "source": "Google News"
     },
@@ -3872,24 +3890,6 @@
       "title": "Ngân hàng Nhà nước tiếp tục chào hoán đổi 1 tỷ USD, rút ngắn kỳ hạn từ 6 tháng xuống 7 ngày - VietnamBiz",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2J3OXhJN05MaXRhNHp3di1qd3ZXM3pyNTFGVllJcm5ROVBFWUw4TnRUMi1xVTUyMUtYeGZZY2ZweGtZNUVXeUZ0Z05SMEJ6TTJOX2pzUXZFZFVpa0ZjOHM2eEJVZ2FuV0VpbjdfTWVyOHlPcXU4VzlocWo1dlF3YmhWT1JYU3h6V1RKbzJqODhzY19OUzhzSjdfSVlOWmRjR00xelpnLTBHUUY3ZTU5WUR4eU9sNjh3VkR2TEY3NEpGME95N3BwaUpWUG5ldw?oc=5",
       "date": "2026-12-25",
-      "source": "Google News"
-    },
-    {
-      "title": "Ngân hàng Nhà nước quay đầu bơm ròng, lãi suất liên ngân hàng kỳ hạn 2 tuần lên 8,75% - Baodautu.vn",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0doZW81Y09DaHlTcG5hN3FtQzU0Z1JFTUJKbkQ2QkotOUlQd29hOF9WdUJ4SElHd1M2NkV5Wlc4UU1JOVdGTlE2Rm1NQ292Wmo3TGFHVUNWa2U5OTJWQ3QyUDM1N1I1X19qUEFxdU13TElKbFMwaG5WeFdnWGF1UHkyNFA5Q2haR2xyQmJaR3JzTFA4Q3JUWkJibDJQRGlIRWJrSm1MdEk0YmJITENuSnU5WXZSQQ?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News"
-    },
-    {
-      "title": "Áp lực lãi suất, thanh khoản ngân hàng và sự dịch chuyển dòng tiền trên thị trường chứng khoán - Fili.vn",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS2NkeDFEeUN3aGtXblFyQUNfdzZHTlF4c2RjakhveFhzRUVoMzlCZHI3WERYS2NqMURSeHpvazF2Zk54UTVTMFdfVm8tRXdlN2RuSWQtd1FtWmpkbDVBTmlHX2RvYTEwcFF0cDJ2dUZFVHZrWG9EdXViVzQyWjRRazJlSFp4T0V0NkZfbzRSUm1fQ0M2MDYzUU84clBoM2VnZWpjMUs1NzZOQUxKOHFKWTRJdk0xRGg0QlpoZnhHbTJIVTM0RjZZRC1oQ2xSdw?oc=5",
-      "date": "2026-12-24",
-      "source": "Google News"
-    },
-    {
-      "title": "Áp lực lãi suất, thanh khoản ngân hàng và sự dịch chuyển dòng tiền trên thị trường chứng khoán - Vietstock",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeXJzQ3Y3ZFhLU0g3QWZIUzQ1S3BUdF9RT2lnZ05iVzBvYW0zeU1nSnRWcnphUWZDYm5WRmZQaUhlNTBlQ2dCTlBjYW9PZUQxQS1Ga01wQWNFb1YzV2VVaVdYN2Z2dkg0ZW1MWVIza2pPeW5YYXZ1OVpwRTBMdkFtcl90bGlrSUZnaEhjaWpuSG9KMXBfNmNKMVYweGo2b0cyaDVXcFNmNEg4RmdjVkN3YkYyajNoUVN4RXRmV2Fkb2twdlBTZVFZb014Q193Nl9vVWlKQw?oc=5",
-      "date": "2026-12-24",
       "source": "Google News"
     }
   ],
