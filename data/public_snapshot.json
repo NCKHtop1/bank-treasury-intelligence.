@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-29T14:31:42.873Z",
+    "checkedAt": "2026-12-30T04:54:32.375Z",
     "tenors": [
       "ON",
       "1W",
@@ -3787,7 +3787,7 @@
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 5.04,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
@@ -3853,6 +3853,12 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXJKa1kyRVR0ZDJSZEVPdDByMmEtRVRZb0hMV1hkaHRUVjQ3bTNpQzRsSGR4WUkycjFpN2ctSVpybUVOUkpXeW5ENE5FUDJtV2kzZDZFR05kMUpUaXRKRm1nUFpZdlBfREItSURrTF9ZS25uZFRpd3FJZEo2LUlwQ0QySGFWSkkzUzFhV2wyRlZtbTE3alptQzVNVHc?oc=5",
       "date": "2026-12-29",
       "source": "Google News"
+    },
+    {
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "date": "2026-12-29",
+      "source": "Federal Reserve"
     },
     {
       "title": "Lãi suất liên ngân hàng kỳ hạn \"vắt sổ\" tăng vọt cuối năm - Baodautu.vn",
@@ -3953,12 +3959,6 @@
     {
       "title": "NHNN tiếp tục hoán đổi ngoại tệ thêm 1 tỷ USD, cung thêm tiền đồng ra hệ thống dịp cuối năm - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT2ZRREpaNExRNU5GSGFsSXNHMm9lbGZyWkgzTEhtWHl6STFpdkdXWWhuQTJlUmpzb25RRVgtcmJ1NnBTdTJhOXVjWUVCMktiU1d0WHBqMTdsM19fUXpDQ2FhRmZldkoyUVhRN3dHcnhqUVZ2NmhCTlV0LWNReDFzLWdCRHFBa2hFZTBKYnk4S0VkUnhCcjMweTREUjRucEZ4UVlQVnZHWUdvQUd0UDIwbTJvU3A0YzBNOEh1Z2JmWHQ?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News"
-    },
-    {
-      "title": "Ngân hàng Nhà nước bơm ròng 12.101 tỷ đồng phiên 25/12 - Người Quan Sát",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFlXbzVDVXV3ZUpqTmtfVFdBc0paR2V6T25COGp5ZVZOaUdZREwyYWZYMzZzNkZNZzNXYmhhOVluazhud3Y3ZFMzWEdFM2RzY3ljbXRZOEkweUtOSHhKM2dJRlFzZlZwbDdBR21URHZEQm03RGZTQWZCR2VkNGVZY2tGcHVNeElVVndZVTZWOF96ZWtO?oc=5",
       "date": "2026-12-25",
       "source": "Google News"
     }
