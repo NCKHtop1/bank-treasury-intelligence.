@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-30T04:54:32.375Z",
+    "checkedAt": "2026-12-31T04:58:07.756Z",
     "tenors": [
       "ON",
       "1W",
@@ -3780,15 +3780,15 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-28",
-      "value": 4.22,
+      "date": "2026-12-29",
+      "value": 4.21,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-28",
-      "value": 5.04,
+      "date": "2026-12-29",
+      "value": 5.07,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -3842,6 +3842,18 @@
     }
   ],
   "news": [
+    {
+      "title": "Lãi suất tiền đồng liên ngân hàng lên hơn 11%/năm - Thanh Niên",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaW5QbzJaaDZ0LXlaeGIzYi0zOE4yYWFPY2l2a2pwSTVrZlVVZlRSY2lBblB5Nl84aV9nNkRkUHhUQnRmbWlKbk9udy1keUk1ZG9mNFdwNlA3OWE5LWQ3aVNIVzhTbElFOVdBSGI3a2ROU2lYWmZ3NUpMNG1jVnV3QUpRQ2FyYnpBTEgtdktrR2NmeTVGdDJR?oc=5",
+      "date": "2026-12-31",
+      "source": "Google News"
+    },
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "date": "2026-12-30",
+      "source": "Federal Reserve"
+    },
     {
       "title": "Lãi suất liên ngân hàng phân hóa mạnh, kỳ hạn 1 tuần tăng lên 9,5% - Baodautu.vn",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTVV5bHdXX0g1OXU3R3RLdGZGMDUySXZCQWZZTGZpWU1WVUY3VzFxRHFKd1BFRXF3bHdEYmIxVEY3Ui04WVgxTGJYY1QyZEJUa3oyVW13NnFoVjlZczF2Y1hQSmF6azBmT2dOdVhTdm94blY2U3VzaTkxT3Jid0VGZm9ZMWY4VUc2N2pTa0RTRTBiY21yUS1fbUZlazg?oc=5",
@@ -3947,18 +3959,6 @@
     {
       "title": "Timo thông báo xử lý sự cố, giao dịch liên ngân hàng lớn cần chờ 1-2 ngày - Hangthat.vn",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbTZwYUxVaXZOTnNGck0yeEs1c0VxWXdaaGhkcnR2ZTFwZzhMYkdFOVpxZ0JzcTZxamxLRlhJa0VvXzVpTTZNejdRbi1PaFBoS0dvSjZmYk9JTDNtajdrdXZaMVZZQThMT3F3cmdjSENCcUM0TXE2NnNhbG5mTHFwLUFLVnRPY0ZLaDRRR0UzcmRMYVhPeTMwVTdpQkk5ZTJWMEQxaDlweWpVckRqcFdBaVd5R0JiaURoZlp6VXhlSHlFcmVhX0xJ?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News"
-    },
-    {
-      "title": "Ngân hàng Nhà nước dự kiến bơm thêm gần 24.500 tỷ đồng chi phí thấp cho hệ thống ngân hàng trước thềm năm mới 2027 - CafeBiz",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMnNFUEtVZnJ4UFEzQmpiUExYcXhSa3o4SlVXMHFqX19HVzRNbm11YzZ2ZnBNOExvblFXU0p6REF1bDVrU2dzN3JmUU5zbXlDU2dNaE5NdE94bW9vSWw4eENLOG1qS2pudktOeWR3ZkIwdGNPaVZQTGZxNjhlR2cxU2pIYllTSi1xYlE4dFpNSkxYMVFyQnJGbU5HVmd2RHNzekluVE8yVG1JdERTN0hkQlFPNk9ObWdKV3NxUThTNkctRl9UcWYtMVBocGpIYXdIUVJ1SHduQnJmZG1lb21oelpIQklVLXlKdDhv?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News"
-    },
-    {
-      "title": "NHNN tiếp tục hoán đổi ngoại tệ thêm 1 tỷ USD, cung thêm tiền đồng ra hệ thống dịp cuối năm - Baodautu.vn",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT2ZRREpaNExRNU5GSGFsSXNHMm9lbGZyWkgzTEhtWHl6STFpdkdXWWhuQTJlUmpzb25RRVgtcmJ1NnBTdTJhOXVjWUVCMktiU1d0WHBqMTdsM19fUXpDQ2FhRmZldkoyUVhRN3dHcnhqUVZ2NmhCTlV0LWNReDFzLWdCRHFBa2hFZTBKYnk4S0VkUnhCcjMweTREUjRucEZ4UVlQVnZHWUdvQUd0UDIwbTJvU3A0YzBNOEh1Z2JmWHQ?oc=5",
       "date": "2026-12-25",
       "source": "Google News"
     }
