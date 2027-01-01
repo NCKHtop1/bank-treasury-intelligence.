@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2027-01-01T05:20:03.105Z",
+    "checkedAt": "2027-01-01T14:29:26.998Z",
     "tenors": [
       "ON",
       "1W",
@@ -3989,6 +3989,12 @@
       "source": "Google News"
     },
     {
+      "title": "Giảm lãi suất: Giới hạn chia sẻ và bài toán chi phí vốn - Tin nhanh chứng khoán",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzM3Z1Z6S2xlaENoNzdqSDRsbXlHR2I3YkdsSDY0Y1dKT3ZIT3dFVFlFY05obUhaVzJCZzNwa3ZNX3gxaVZQNjdzSzF0eGx5T2FOdk4tRE0xTmlLTWNWZFpwWVk5TnRGc0MwXzdNX0stS2Y1VTRaTWtFQWJiMkVhLVZEQTFvY3VCYmNTUWF5MGt6Y296RDRXSHRNUjQ1S05aOXlFWk0wUdIBowFBVV95cUxPZ2lrTUFZR3licThYTzZxMjU0amZWNjdydE1CZVFQb1h3M2hpcWtXWDBTTEIzNVZaalJGQ25qV0VRWlprREpKSGlyaUgwZ0JBVFJlN3BWcWxkWTlodjRobG0tdXE5Ul9SaEV1b1VQNG91UWFOTFppQVQzVjlvb0pvRHpXTDZHWWUxMkN2NWpTUEFPYThUUHFQdUp1QTFOeWVZaXBV?oc=5",
+      "date": "2027-01-01",
+      "source": "Google News"
+    },
+    {
       "title": "Lãi suất tiền đồng liên ngân hàng lên hơn 11%/năm - Báo Thanh Niên",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaW5QbzJaaDZ0LXlaeGIzYi0zOE4yYWFPY2l2a2pwSTVrZlVVZlRSY2lBblB5Nl84aV9nNkRkUHhUQnRmbWlKbk9udy1keUk1ZG9mNFdwNlA3OWE5LWQ3aVNIVzhTbElFOVdBSGI3a2ROU2lYWmZ3NUpMNG1jVnV3QUpRQ2FyYnpBTEgtdktrR2NmeTVGdDJR?oc=5",
       "date": "2026-12-31",
@@ -4094,12 +4100,6 @@
       "title": "Tuần qua, Ngân hàng Nhà nước bơm ròng hơn 36.555 tỷ đồng hỗ trợ thanh khoản - CafeF",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXpWUkw5bXRqeDZBczhnREZqWTNnTXFiUkdZRVk2NFFDNk5GQ2tUaWlwbXFWeWt2MlRmNU1Uc1NnNS0xMnhzdHZEZ0lGSmR0dnRnUmxfVXhodmpLNVFLWDFtbGFreDdRZXg3eTNmSXFGRmFnSUdPSGJUbTYzaVo3RThBaGp3TnNKN3R6ajU3M0FRQkt2M19GSV9FU1h5Y1dsZGRJcEltSlRLb0otNmdGQTNZSQ?oc=5",
       "date": "2026-12-26",
-      "source": "Google News"
-    },
-    {
-      "title": "Lãi suất năm 2026: Bài toán cân bằng giữa áp lực tỷ giá và mục tiêu hỗ trợ tăng trưởng | Fili Longform - Fili.vn",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZmtCNlZockhxVjlMTkppSGFTTDAxU3U2X2lzQUhGSHN6bWYwb3lDRTZkMHVsd1ZqZ0VDTW5jWnZxUk9vOGlta0ZFMVd1ajBza19objFJdVlIMGRBNmdEYmRpN2V1NWlyaTdFQi1taHVlWDMxY0w3bG92ajNtUW9RY3g4eC1FWFF0WnozT3JGYkhKOHRvZi12NnU5SFM4SUwwM3hlLW1TYXE4eGlJdmtWNjlSVHU3VjB1azBWZXNVVnVoVmM?oc=5",
-      "date": "2026-12-25",
       "source": "Google News"
     }
   ],
