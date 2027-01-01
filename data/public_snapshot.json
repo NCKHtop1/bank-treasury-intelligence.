@@ -3,7 +3,7 @@
   "meta": {
     "kind": "public_snapshot",
     "description": "Last verified public observations, refresh does not change observation dates",
-    "checkedAt": "2026-12-31T12:56:04.771Z",
+    "checkedAt": "2027-01-01T05:20:03.105Z",
     "tenors": [
       "ON",
       "1W",
@@ -3920,15 +3920,15 @@
   },
   "macro": {
     "SOFR": {
-      "date": "2026-12-29",
-      "value": 4.21,
+      "date": "2026-12-30",
+      "value": 4.2,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "quality": "public_observed"
     },
     "DGS10": {
-      "date": "2026-12-29",
-      "value": 5.07,
+      "date": "2026-12-30",
+      "value": 5.06,
       "source": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "quality": "public_observed"
@@ -3983,7 +3983,13 @@
   ],
   "news": [
     {
-      "title": "Lãi suất tiền đồng liên ngân hàng lên hơn 11%/năm - Thanh Niên",
+      "title": "Vay nhau qua đêm 1,6%, vay 1 tuần mất 9,5% - Chợ Giá",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkliZGVxTk5iZ0FmdDBBSjFTLVJtT242Q3Uza21qanR0TkNfUlNzOFNPWnhodC1RaUdsM2d5SFZURDhVYmhpVVJhTVBfYUllV3pBYmQ2MmZTT1RZM0FMRmpmMXZtNy04R3Q3QXlfc2U3UThJcXotSW1tMkFEV0xPckNmemRTczNrRy1yNUtZNA?oc=5",
+      "date": "2027-01-01",
+      "source": "Google News"
+    },
+    {
+      "title": "Lãi suất tiền đồng liên ngân hàng lên hơn 11%/năm - Báo Thanh Niên",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaW5QbzJaaDZ0LXlaeGIzYi0zOE4yYWFPY2l2a2pwSTVrZlVVZlRSY2lBblB5Nl84aV9nNkRkUHhUQnRmbWlKbk9udy1keUk1ZG9mNFdwNlA3OWE5LWQ3aVNIVzhTbElFOVdBSGI3a2ROU2lYWmZ3NUpMNG1jVnV3QUpRQ2FyYnpBTEgtdktrR2NmeTVGdDJR?oc=5",
       "date": "2026-12-31",
       "source": "Google News"
@@ -4093,12 +4099,6 @@
     {
       "title": "Lãi suất năm 2026: Bài toán cân bằng giữa áp lực tỷ giá và mục tiêu hỗ trợ tăng trưởng | Fili Longform - Fili.vn",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZmtCNlZockhxVjlMTkppSGFTTDAxU3U2X2lzQUhGSHN6bWYwb3lDRTZkMHVsd1ZqZ0VDTW5jWnZxUk9vOGlta0ZFMVd1ajBza19objFJdVlIMGRBNmdEYmRpN2V1NWlyaTdFQi1taHVlWDMxY0w3bG92ajNtUW9RY3g4eC1FWFF0WnozT3JGYkhKOHRvZi12NnU5SFM4SUwwM3hlLW1TYXE4eGlJdmtWNjlSVHU3VjB1azBWZXNVVnVoVmM?oc=5",
-      "date": "2026-12-25",
-      "source": "Google News"
-    },
-    {
-      "title": "Timo thông báo xử lý sự cố, giao dịch liên ngân hàng lớn cần chờ 1-2 ngày - Hangthat.vn",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbTZwYUxVaXZOTnNGck0yeEs1c0VxWXdaaGhkcnR2ZTFwZzhMYkdFOVpxZ0JzcTZxamxLRlhJa0VvXzVpTTZNejdRbi1PaFBoS0dvSjZmYk9JTDNtajdrdXZaMVZZQThMT3F3cmdjSENCcUM0TXE2NnNhbG5mTHFwLUFLVnRPY0ZLaDRRR0UzcmRMYVhPeTMwVTdpQkk5ZTJWMEQxaDlweWpVckRqcFdBaVd5R0JiaURoZlp6VXhlSHlFcmVhX0xJ?oc=5",
       "date": "2026-12-25",
       "source": "Google News"
     }
